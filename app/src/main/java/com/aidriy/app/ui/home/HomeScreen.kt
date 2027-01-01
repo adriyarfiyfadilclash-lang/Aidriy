@@ -69,6 +69,7 @@ import com.aidriy.app.ui.components.EmptyState
 import com.aidriy.app.ui.components.ErrorState
 import com.aidriy.app.ui.components.LoadingState
 import com.aidriy.app.ui.components.ProfileAvatar
+import com.aidriy.app.ui.components.AidriyCard
 import com.aidriy.app.ui.components.QuickActionCard
 import com.aidriy.app.ui.components.RecordCard
 import com.aidriy.app.ui.components.SectionTitle
@@ -266,11 +267,24 @@ fun HomeScreen(
                         { actions.openJournal(uiState.today) }, Modifier.weight(1f).testTag("quick_journal"),
                     )
                 }
-                QuickActionCard(
-                    Icons.Outlined.RecordVoiceOver, AidriyColors.accent(AccentKey.ORANGE),
-                    stringResource(R.string.qa_speech), stringResource(R.string.qa_speech_sub),
-                    actions.openSpeech, Modifier.fillMaxWidth().testTag("quick_speech"),
-                )
+                // One slim row, so the newest notes stay visible below it.
+                AidriyCard(onClick = actions.openSpeech, modifier = Modifier.fillMaxWidth().testTag("quick_speech")) {
+                    Row(
+                        modifier = Modifier.padding(horizontal = Spacing.md, vertical = Spacing.sm),
+                        horizontalArrangement = Arrangement.spacedBy(Spacing.md),
+                        verticalAlignment = Alignment.CenterVertically,
+                    ) {
+                        AccentTile(Icons.Outlined.RecordVoiceOver, AidriyColors.accent(AccentKey.ORANGE), size = 38.dp, iconSize = 20.dp)
+                        Column {
+                            Text(stringResource(R.string.qa_speech), style = MaterialTheme.typography.titleSmall)
+                            Text(
+                                stringResource(R.string.qa_speech_sub),
+                                style = MaterialTheme.typography.labelMedium,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            )
+                        }
+                    }
+                }
             }
         }
         item {

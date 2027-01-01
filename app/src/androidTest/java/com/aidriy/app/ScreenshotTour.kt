@@ -8,6 +8,7 @@ import androidx.compose.ui.test.hasTestTag
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
+import androidx.compose.ui.test.onAllNodesWithTag
 import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onFirst
 import androidx.compose.ui.test.performTouchInput
@@ -376,8 +377,13 @@ class ScreenshotTour {
         composeRule.onNodeWithTag("acc_to_register").performClick()
         Thread.sleep(300)
         shot("26_akun_daftar")
-        back()
-        Thread.sleep(400)
+        // Back closes the keyboard, the form, then the account screen; stop once the tabs are back.
+        repeat(4) {
+            if (composeRule.onAllNodesWithTag("nav_beranda").fetchSemanticsNodes().isEmpty()) {
+                back()
+                Thread.sleep(500)
+            }
+        }
         speechTour()
     }
 

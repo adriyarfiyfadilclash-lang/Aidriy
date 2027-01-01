@@ -403,11 +403,13 @@ class ScreenshotTour {
         composeRule.onNodeWithTag("voice_CITRA").performClick()
         Thread.sleep(600)
         composeRule.onNodeWithTag("speech_generate").performClick()
-        waitForTag("speech_download_ok")
-        shot("30_suara_unduh")
-        composeRule.onNodeWithTag("speech_download_ok").performClick()
-        waitForTag("speech_job")
-        shot("31_suara_proses")
+        // SpeechLiveTest may have downloaded the voices already; then there is no dialog and work starts at once.
+        Thread.sleep(600)
+        if (composeRule.onAllNodesWithTag("speech_download_ok").fetchSemanticsNodes().isNotEmpty()) {
+            shot("30_suara_unduh")
+            composeRule.onNodeWithTag("speech_download_ok").performClick()
+            shot("31_suara_proses")
+        }
         composeRule.waitUntilAtLeastOneExists(hasTestTag("speech_item"), timeoutMillis = 300_000)
         shot("32_suara_hasil")
     }

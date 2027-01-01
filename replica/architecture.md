@@ -195,3 +195,9 @@ QUEUED -> RUNNING -> DONE
 | Manual di HP | Kualitas suara Indonesia, mode pesawat, berbagi ke aplikasi edit video |
 
 Mesin palsu (`FakeSpeechEngine`) dipakai di CI, karena emulator belum tentu punya suara Indonesia.
+
+### Syarat sebelum menulis migrasi v6
+
+Repo ini belum menyimpan ekspor skema Room (`app/schemas` tidak ada; CI mengirimnya ke branch `ci-schemas`). Ambil `5.json` dari branch itu dan commit, supaya migrasi v5 ke v6 bisa diuji terhadap skema v5 yang sebenarnya.
+
+`schema.sql` sudah dijalankan di SQLite desktop: empat tabel terbentuk dan hapus berantai berfungsi. Kecocokannya dengan entity Room baru terbukti saat build dan `MigrationTest` lulus.

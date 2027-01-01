@@ -1,0 +1,2 @@
+01-01 06:35:23.364  6671  6692 I TestRunner: started: history_is_newest_first_and_range_is_chronological(com.aidriy.app.data.JournalRepositoryTest)
+01-01 06:35:23.402  6671  6692 I TestRunner: finished: history_is_newest_first_and_range_is_chronological(com.aidriy.app.data.JournalRepositoryTest)

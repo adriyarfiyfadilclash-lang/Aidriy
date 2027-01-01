@@ -1,0 +1,2 @@
+01-01 06:35:23.722  6671  6692 I TestRunner: started: update_of_missing_note_returns_not_found(com.aidriy.app.data.NoteRepositoryTest)
+01-01 06:35:23.738  6671  6692 I TestRunner: finished: update_of_missing_note_returns_not_found(com.aidriy.app.data.NoteRepositoryTest)

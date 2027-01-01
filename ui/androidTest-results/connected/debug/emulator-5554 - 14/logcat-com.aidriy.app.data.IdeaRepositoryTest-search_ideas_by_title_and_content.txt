@@ -1,0 +1,2 @@
+01-01 06:35:22.264  6671  6692 I TestRunner: started: search_ideas_by_title_and_content(com.aidriy.app.data.IdeaRepositoryTest)
+01-01 06:35:22.328  6671  6692 I TestRunner: finished: search_ideas_by_title_and_content(com.aidriy.app.data.IdeaRepositoryTest)

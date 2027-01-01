@@ -1,0 +1,4 @@
+01-01 06:35:22.375  6671  6692 I TestRunner: started: convert_missing_idea_fails_without_creating_a_note(com.aidriy.app.data.IdeaRepositoryTest)
+01-01 06:35:22.411  1031  1322 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+01-01 06:35:22.418  1031  1322 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+01-01 06:35:22.479  6671  6692 I TestRunner: finished: convert_missing_idea_fails_without_creating_a_note(com.aidriy.app.data.IdeaRepositoryTest)

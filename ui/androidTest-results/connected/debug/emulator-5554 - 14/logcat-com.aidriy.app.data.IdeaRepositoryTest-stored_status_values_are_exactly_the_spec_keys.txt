@@ -1,0 +1,2 @@
+01-01 06:35:23.167  6671  6692 I TestRunner: started: stored_status_values_are_exactly_the_spec_keys(com.aidriy.app.data.IdeaRepositoryTest)
+01-01 06:35:23.209  6671  6692 I TestRunner: finished: stored_status_values_are_exactly_the_spec_keys(com.aidriy.app.data.IdeaRepositoryTest)

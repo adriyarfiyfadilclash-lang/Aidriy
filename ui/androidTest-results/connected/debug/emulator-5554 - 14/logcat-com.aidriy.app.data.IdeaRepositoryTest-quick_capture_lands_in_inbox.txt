@@ -1,0 +1,2 @@
+01-01 06:35:22.330  6671  6692 I TestRunner: started: quick_capture_lands_in_inbox(com.aidriy.app.data.IdeaRepositoryTest)
+01-01 06:35:22.373  6671  6692 I TestRunner: finished: quick_capture_lands_in_inbox(com.aidriy.app.data.IdeaRepositoryTest)

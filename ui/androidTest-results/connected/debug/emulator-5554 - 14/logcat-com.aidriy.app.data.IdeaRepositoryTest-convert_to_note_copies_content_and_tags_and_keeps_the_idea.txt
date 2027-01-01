@@ -1,0 +1,4 @@
+01-01 06:35:22.154  6671  6692 I TestRunner: started: convert_to_note_copies_content_and_tags_and_keeps_the_idea(com.aidriy.app.data.IdeaRepositoryTest)
+01-01 06:35:22.156   137   137 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+01-01 06:35:22.156  6763  6784 I Gralloc4: mapper 4.x is not supported
+01-01 06:35:22.261  6671  6692 I TestRunner: finished: convert_to_note_copies_content_and_tags_and_keeps_the_idea(com.aidriy.app.data.IdeaRepositoryTest)

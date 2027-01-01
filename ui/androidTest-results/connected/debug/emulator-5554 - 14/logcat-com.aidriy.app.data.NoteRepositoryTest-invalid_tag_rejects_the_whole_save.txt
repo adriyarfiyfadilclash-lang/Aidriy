@@ -1,0 +1,2 @@
+01-01 06:35:23.702  6671  6692 I TestRunner: started: invalid_tag_rejects_the_whole_save(com.aidriy.app.data.NoteRepositoryTest)
+01-01 06:35:23.720  6671  6692 I TestRunner: finished: invalid_tag_rejects_the_whole_save(com.aidriy.app.data.NoteRepositoryTest)

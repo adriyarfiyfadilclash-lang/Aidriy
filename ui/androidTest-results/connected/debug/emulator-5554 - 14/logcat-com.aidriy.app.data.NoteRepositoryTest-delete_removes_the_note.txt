@@ -1,0 +1,2 @@
+01-01 06:35:23.808  6671  6692 I TestRunner: started: delete_removes_the_note(com.aidriy.app.data.NoteRepositoryTest)
+01-01 06:35:23.831  6671  6692 I TestRunner: finished: delete_removes_the_note(com.aidriy.app.data.NoteRepositoryTest)

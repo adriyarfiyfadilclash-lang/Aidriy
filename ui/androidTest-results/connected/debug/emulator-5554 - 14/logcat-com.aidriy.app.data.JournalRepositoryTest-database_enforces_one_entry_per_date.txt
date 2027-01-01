@@ -1,0 +1,2 @@
+01-01 06:35:23.404  6671  6692 I TestRunner: started: database_enforces_one_entry_per_date(com.aidriy.app.data.JournalRepositoryTest)
+01-01 06:35:23.420  6671  6692 I TestRunner: finished: database_enforces_one_entry_per_date(com.aidriy.app.data.JournalRepositoryTest)

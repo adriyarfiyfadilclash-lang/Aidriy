@@ -1,0 +1,2 @@
+01-01 06:35:23.662  6671  6692 I TestRunner: started: like_wildcards_in_the_query_are_literal(com.aidriy.app.data.NoteRepositoryTest)
+01-01 06:35:23.701  6671  6692 I TestRunner: finished: like_wildcards_in_the_query_are_literal(com.aidriy.app.data.NoteRepositoryTest)

@@ -1,0 +1,2 @@
+01-01 06:35:23.916  6671  6692 I TestRunner: started: update_changes_content_and_updatedAt_only(com.aidriy.app.data.NoteRepositoryTest)
+01-01 06:35:23.933  6671  6692 I TestRunner: finished: update_changes_content_and_updatedAt_only(com.aidriy.app.data.NoteRepositoryTest)

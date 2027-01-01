@@ -1,0 +1,103 @@
+01-01 06:35:24.172  6671  6692 I TestRunner: started: makesSavesAndDeletesARecording(com.aidriy.app.data.speech.SpeechLiveTest)
+01-01 06:35:24.958  6671  6697 D MediaCodecList: codecHandlesFormat: no format, so no extra checks
+01-01 06:35:24.959  6671  6821 D CCodec  : allocate(c2.android.aac.encoder)
+01-01 06:35:24.960  6671  6821 I CCodec  : setting up 'default' as default (vendor) store
+01-01 06:35:24.961  6671  6821 I CCodec  : Created component [c2.android.aac.encoder]
+01-01 06:35:24.962  6671  6821 D CCodecConfig: read media type: audio/mp4a-latm
+01-01 06:35:24.963  6671  6821 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+01-01 06:35:24.963  6671  6821 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+01-01 06:35:24.963  6671  6821 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+01-01 06:35:24.964  6671  6821 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+01-01 06:35:24.964  6671  6821 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+01-01 06:35:24.964  6671  6821 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+01-01 06:35:24.965  6671  6821 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+01-01 06:35:24.966  6671  6821 I CCodecConfig: query failed after returning 9 values (BAD_INDEX)
+01-01 06:35:24.966  6671  6821 D CCodecConfig: c2 config diff is Dict {
+01-01 06:35:24.966  6671  6821 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
+01-01 06:35:24.966  6671  6821 D CCodecConfig:   c2::u32 coded.pl.level = 0
+01-01 06:35:24.966  6671  6821 D CCodecConfig:   c2::u32 coded.pl.profile = 8192
+01-01 06:35:24.966  6671  6821 D CCodecConfig:   c2::u32 coding.aac-sbr-mode.value = 3
+01-01 06:35:24.966  6671  6821 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 2048
+01-01 06:35:24.966  6671  6821 D CCodecConfig:   c2::u32 input.delay.value = 0
+01-01 06:35:24.966  6671  6821 D CCodecConfig:   string input.media-type.value = "audio/raw"
+01-01 06:35:24.966  6671  6821 D CCodecConfig:   string output.media-type.value = "audio/mp4a-latm"
+01-01 06:35:24.966  6671  6821 D CCodecConfig:   c2::u32 raw.channel-count.value = 1
+01-01 06:35:24.966  6671  6821 D CCodecConfig:   c2::u32 raw.sample-rate.value = 44100
+01-01 06:35:24.966  6671  6821 D CCodecConfig: }
+01-01 06:35:24.969  6671  6697 D MPEG4Writer: PreAllocation enabled
+01-01 06:35:24.970  6671  6697 D MediaCodec: shapeMediaFormat: deltas(0): AMessage(what = 0x00000000) = {
+01-01 06:35:24.970  6671  6697 D MediaCodec:   }
+01-01 06:35:24.970  6671  6821 D MediaCodec: flushMediametrics
+01-01 06:35:24.970  6671  6821 D CCodec  : [c2.android.aac.encoder] buffers are bound to CCodec for this session
+01-01 06:35:24.970  6671  6821 D CCodecConfig: no c2 equivalents for flags
+01-01 06:35:24.970  6671  6821 D CCodecConfig: no c2 equivalents for encoder
+01-01 06:35:24.970  6671  6821 D CCodecConfig: c2 config diff is   c2::u32 coded.bitrate.value = 96000
+01-01 06:35:24.970  6671  6821 W Codec2Client: query -- param skipped: index = 1107298332.
+01-01 06:35:24.970  6671  6821 D CCodec  : encoding statistics level = 0
+01-01 06:35:24.970  6671  6821 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+01-01 06:35:24.970  6671  6821 D CCodec  :   int32_t sample-rate = 44100
+01-01 06:35:24.970  6671  6821 D CCodec  :   int32_t channel-count = 1
+01-01 06:35:24.970  6671  6821 D CCodec  :   int32_t max-input-size = 2048
+01-01 06:35:24.970  6671  6821 D CCodec  :   string mime = "audio/raw"
+01-01 06:35:24.970  6671  6821 D CCodec  :   int32_t android._config-pcm-encoding = 2
+01-01 06:35:24.970  6671  6821 D CCodec  : }
+01-01 06:35:24.971  6671  6821 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
+01-01 06:35:24.971  6671  6821 D CCodec  :   int32_t sample-rate = 44100
+01-01 06:35:24.971  6671  6821 D CCodec  :   int32_t bitrate = 96000
+01-01 06:35:24.971  6671  6821 D CCodec  :   int32_t channel-count = 1
+01-01 06:35:24.971  6671  6821 D CCodec  :   int32_t level = 0
+01-01 06:35:24.971  6671  6821 D CCodec  :   int32_t max-bitrate = 96000
+01-01 06:35:24.971  6671  6821 D CCodec  :   string mime = "audio/mp4a-latm"
+01-01 06:35:24.971  6671  6821 D CCodec  :   int32_t profile = 2
+01-01 06:35:24.971  6671  6821 D CCodec  : }
+01-01 06:35:24.971  6671  6821 I CCodecConfig: query failed after returning 9 values (BAD_INDEX)
+01-01 06:35:24.971  6671  6821 W Codec2Client: query -- param skipped: index = 1342179345.
+01-01 06:35:24.971  6671  6821 W Codec2Client: query -- param skipped: index = 2415921170.
+01-01 06:35:24.972  6671  6821 W Codec2Client: query -- param skipped: index = 3254792206.
+01-01 06:35:24.972  6671  6821 W Codec2Client: query -- param skipped: index = 3254792194.
+01-01 06:35:24.972   477   874 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x731f483e5c28 cached: 0/0M, 0/0% in use; allocs: 309, 100% recycled; transfers: 309, 100% unfetched
+01-01 06:35:24.973  6671  6821 D CCodecBufferChannel: [c2.android.aac.encoder#274] Created input block pool with allocatorID 16 => poolID 18 - OK (0)
+01-01 06:35:24.973  6671  6756 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x7106f5fb07c8 cached: 0/0M, 0/0% in use; allocs: 315, 98% recycled; transfers: 620, 99% unfetched
+01-01 06:35:24.974  6671  6821 I CCodecBufferChannel: [c2.android.aac.encoder#274] Created output block pool with allocatorID 16 => poolID 29 - OK
+01-01 06:35:24.974  6671  6821 D CCodecBufferChannel: [c2.android.aac.encoder#274] Configured output block pool ids 29 => OK
+01-01 06:35:24.975   477  6822 D SimpleC2Component: Using output block pool with poolID 29 => got 29 - 0
+01-01 06:35:25.535  1743  4716 W A       : [Download] response code: 400
+01-01 06:35:26.359  6546  6546 I AidlLazyServiceRegistrar: Process has 0 (of 1 available) client(s) in use after notification artd has clients: 0
+01-01 06:35:26.359  6546  6546 I AidlLazyServiceRegistrar: Trying to shut down the service. No clients in use for any service in process.
+01-01 06:35:26.362  6546  6546 I AidlLazyServiceRegistrar: Unregistered all clients and exiting
+01-01 06:35:26.829  6671  6697 D MPEG4Writer: fpathconf _PC_FILESIZEBITS:64
+01-01 06:35:26.830  6671  6697 D MPEG4Writer: File size limit set to 4503599627370495 bytes implicitly
+01-01 06:35:26.830  6671  6697 D MPEG4Writer: MP4WtrCtrlHlpLooper Started
+01-01 06:35:26.830  6671  6697 I MPEG4Writer: limits: 4503599627370495/0 bytes/us, bit rate: -1 bps and the estimated moov size 3192 bytes
+01-01 06:35:26.833  6671  6825 I MPEG4Writer: setStartTimestampUs: 0
+01-01 06:35:26.834  6671  6825 I MPEG4Writer: Earliest track starting time: 0
+01-01 06:35:27.133  6671  6697 D MPEG4Writer: reset()
+01-01 06:35:27.133  6671  6697 D MPEG4Writer: Audio track stopping. Stop source
+01-01 06:35:27.133  6671  6697 D MPEG4Writer: Audio track source stopping
+01-01 06:35:27.133  6671  6697 D MPEG4Writer: Audio track source stopped
+01-01 06:35:27.133  6671  6825 V MediaWriter: Track event err/info msg:101, trackId:1, type:1000,val:-1011
+01-01 06:35:27.133  6671  6825 I MPEG4Writer: Received total/0-length (198/0) buffers and encoded 198 frames. - Audio
+01-01 06:35:27.133  6671  6825 I MPEG4Writer: Audio track drift time: 0 us
+01-01 06:35:27.134  6671  6697 D MPEG4Writer: Audio track stopped. Status:0. Stop source
+01-01 06:35:27.134  6671  6823 D MPEG4Writer: 0 chunks are written in the last batch
+01-01 06:35:27.134  6671  6697 D MPEG4Writer: WriterThread stopped. Status:0
+01-01 06:35:27.135  6671  6697 I MPEG4Writer: Adjust the moov start time from 0 us -> 0 us
+01-01 06:35:27.135  6671  6697 I MPEG4Writer: MOOV atom was written to the file
+01-01 06:35:27.135  6671  6697 D MPEG4Writer: release()
+01-01 06:35:27.135  6671  6697 D MPEG4Writer: ftruncate mPreAllocateFileEndOffset:60619 mOffset:1497 mMdatEndOffset:58403 diff:2216
+01-01 06:35:27.136  6671  6697 D MPEG4Writer: final fsync() takes 1 ms, file size 58403
+01-01 06:35:27.136  6671  6697 D MPEG4Writer: MP4WtrCtrlHlpLooper stopped
+01-01 06:35:27.136  6671  6697 D MPEG4Writer: Top 5 write durations(microseconds): #1:10 #2:10 #3:18 #4:37 #5:43
+01-01 06:35:27.137  6671  6821 D CCodecBufferChannel: [c2.android.aac.encoder#274] MediaCodec discarded an unknown buffer
+01-01 06:35:27.137  6671  6821 D CCodecBufferChannel: [c2.android.aac.encoder#274] MediaCodec discarded an unknown buffer
+01-01 06:35:27.137  6671  6821 D CCodecBufferChannel: [c2.android.aac.encoder#274] MediaCodec discarded an unknown buffer
+01-01 06:35:27.138   477   874 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+01-01 06:35:27.138   477   874 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+01-01 06:35:27.138  6671  6821 D MediaCodec: flushMediametrics
+01-01 06:35:27.138  6671  6697 D MPEG4Writer: reset()
+01-01 06:35:27.138  6671  6697 D MPEG4Writer: Audio track stopping. Stop source
+01-01 06:35:27.138  6671  6697 E MPEG4Writer: Stop() called but track is not started or stopped
+01-01 06:35:27.139  6671  6821 D MediaCodec: flushMediametrics
+01-01 06:35:27.139  6671  6821 W MediaCodec: no metrics handle found
+01-01 06:35:27.139  6671  6826 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+01-01 06:35:27.230  6671  6692 I TestRunner: finished: makesSavesAndDeletesARecording(com.aidriy.app.data.speech.SpeechLiveTest)

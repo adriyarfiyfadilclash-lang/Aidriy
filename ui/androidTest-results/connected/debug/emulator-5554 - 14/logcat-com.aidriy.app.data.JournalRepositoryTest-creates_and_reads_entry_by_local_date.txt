@@ -1,0 +1,2 @@
+01-01 06:35:23.344  6671  6692 I TestRunner: started: creates_and_reads_entry_by_local_date(com.aidriy.app.data.JournalRepositoryTest)
+01-01 06:35:23.362  6671  6692 I TestRunner: finished: creates_and_reads_entry_by_local_date(com.aidriy.app.data.JournalRepositoryTest)

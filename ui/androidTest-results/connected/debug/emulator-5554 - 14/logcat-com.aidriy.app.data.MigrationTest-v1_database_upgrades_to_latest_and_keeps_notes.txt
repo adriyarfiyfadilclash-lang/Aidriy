@@ -1,0 +1,2 @@
+01-01 06:35:23.491  6671  6692 I TestRunner: started: v1_database_upgrades_to_latest_and_keeps_notes(com.aidriy.app.data.MigrationTest)
+01-01 06:35:23.601  6671  6692 I TestRunner: finished: v1_database_upgrades_to_latest_and_keeps_notes(com.aidriy.app.data.MigrationTest)

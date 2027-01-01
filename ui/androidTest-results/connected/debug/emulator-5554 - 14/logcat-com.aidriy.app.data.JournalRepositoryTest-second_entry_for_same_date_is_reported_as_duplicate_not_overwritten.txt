@@ -1,0 +1,2 @@
+01-01 06:35:23.467  6671  6692 I TestRunner: started: second_entry_for_same_date_is_reported_as_duplicate_not_overwritten(com.aidriy.app.data.JournalRepositoryTest)
+01-01 06:35:23.489  6671  6692 I TestRunner: finished: second_entry_for_same_date_is_reported_as_duplicate_not_overwritten(com.aidriy.app.data.JournalRepositoryTest)

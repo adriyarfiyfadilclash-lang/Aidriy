@@ -1,0 +1,2 @@
+01-01 06:35:23.603  6671  6692 I TestRunner: started: favorites_and_archive_scopes(com.aidriy.app.data.NoteRepositoryTest)
+01-01 06:35:23.660  6671  6692 I TestRunner: finished: favorites_and_archive_scopes(com.aidriy.app.data.NoteRepositoryTest)

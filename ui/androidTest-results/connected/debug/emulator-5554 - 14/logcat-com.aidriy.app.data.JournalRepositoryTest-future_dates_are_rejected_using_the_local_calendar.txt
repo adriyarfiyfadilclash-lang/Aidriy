@@ -1,0 +1,2 @@
+01-01 06:35:23.421  6671  6692 I TestRunner: started: future_dates_are_rejected_using_the_local_calendar(com.aidriy.app.data.JournalRepositoryTest)
+01-01 06:35:23.439  6671  6692 I TestRunner: finished: future_dates_are_rejected_using_the_local_calendar(com.aidriy.app.data.JournalRepositoryTest)

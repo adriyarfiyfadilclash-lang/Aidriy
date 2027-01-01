@@ -1,0 +1,2 @@
+01-01 06:35:23.315  6671  6692 I TestRunner: started: search_and_delete(com.aidriy.app.data.JournalRepositoryTest)
+01-01 06:35:23.343  6671  6692 I TestRunner: finished: search_and_delete(com.aidriy.app.data.JournalRepositoryTest)

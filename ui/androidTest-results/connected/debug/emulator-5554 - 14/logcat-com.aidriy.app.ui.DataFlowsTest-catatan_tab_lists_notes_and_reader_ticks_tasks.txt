@@ -1,0 +1,72 @@
+01-01 06:35:50.158  6671  6692 I TestRunner: started: catatan_tab_lists_notes_and_reader_ticks_tasks(com.aidriy.app.ui.DataFlowsTest)
+01-01 06:35:50.245  6671  6692 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@1dabbca]
+01-01 06:35:50.269  6671  6692 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+01-01 06:35:50.346   839   910 D SplashScreenView: Build android.window.SplashScreenView{4b79d6f V.E...... ......ID 0,0-0,0}
+01-01 06:35:50.346   839   910 D SplashScreenView: Icon: view: null drawable: null size: 0
+01-01 06:35:50.346   839   910 D SplashScreenView: Branding: view: android.view.View{7000a7c G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+01-01 06:35:50.348  6763  6763 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@50ceed6
+01-01 06:35:50.350   527  2155 W InputManager-JNI: Input channel object '4616586 com.adriy.notesbyadriy.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity (client)' was disposed without first being removed with the input manager!
+01-01 06:35:50.407   404   404 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+01-01 06:35:50.416  6671  6671 D LifecycleMonitor: Lifecycle status change: com.aidriy.app.MainActivity@fe966e in: PRE_ON_CREATE
+01-01 06:35:50.425  6671  6671 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+01-01 06:35:50.472  1682  1682 I GsaVoiceInteractionSrv: Handling ACTION_STOP_HOTWORD
+01-01 06:35:50.473  1682  2314 E HwDetectorWithState: a: 3
+01-01 06:35:50.494  6671  6671 D LifecycleMonitor: Lifecycle status change: com.aidriy.app.MainActivity@fe966e in: CREATED
+01-01 06:35:50.497  6671  6671 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=com.aidriy.app.MainActivity@fe966e
+01-01 06:35:50.500  6671  6671 D LifecycleMonitor: Lifecycle status change: com.aidriy.app.MainActivity@fe966e in: STARTED
+01-01 06:35:50.519  6671  6671 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=com.aidriy.app.MainActivity@fe966e
+01-01 06:35:50.521  6671  6671 D LifecycleMonitor: Lifecycle status change: com.aidriy.app.MainActivity@fe966e in: RESUMED
+01-01 06:35:50.521  6671  6671 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=com.aidriy.app.MainActivity@fe966e
+01-01 06:35:50.553   839   923 D EGL_emulation: app_time_stats: avg=1926.38ms min=647.42ms max=3205.34ms count=2
+01-01 06:35:50.561  6671  6671 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+01-01 06:35:50.573   839   909 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@89139b5
+01-01 06:35:50.577   527  2155 W InputManager-JNI: Input channel object '547abf3 Splash Screen com.adriy.notesbyadriy.test (client)' was disposed without first being removed with the input manager!
+01-01 06:35:50.872   527   546 W ziparchive: Unable to open '/data/app/~~V2zrF1GD4__enKymO6ud9g==/com.adriy.notesbyadriy-2G5oyOfgRky-uc1LN4arUw==/base.dm': No such file or directory
+01-01 06:35:50.878   527   546 I ActivityTaskManager: Displayed com.adriy.notesbyadriy/com.aidriy.app.MainActivity for user 0: +596ms
+01-01 06:35:50.890   527  2155 I ImeTracker: com.adriy.notesbyadriy:9c7f8ec8: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-01 06:35:50.890   527  2155 I ImeTracker: com.adriy.notesbyadriy:9c7f8ec8: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 06:35:50.894  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+01-01 06:35:50.894  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+01-01 06:35:50.894  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.adriy.notesbyadriy fieldId=0 fieldName=null extras=null}, false)
+01-01 06:35:50.894  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+01-01 06:35:50.895  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+01-01 06:35:50.905  6123  6151 I ImeTracker: com.google.android.apps.nexuslauncher:513f2c3b: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+01-01 06:35:50.905  6123  6151 I ImeTracker: com.google.android.apps.nexuslauncher:513f2c3b: onFailed at PHASE_CLIENT_VIEW_SERVED
+01-01 06:35:50.906  6123  6163 D OneSearchSuggestProvider: Shut down the binder channel
+01-01 06:35:50.906  6123  6571 I IPCThreadState: oneway function results for code 2 on binder at 0x710785e35e60 will be dropped but finished with status UNKNOWN_TRANSACTION
+01-01 06:35:50.914   839   909 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@4aa18b
+01-01 06:35:50.914   527  2203 W InputManager-JNI: Input channel object 'b589734 Splash Screen com.adriy.notesbyadriy (client)' was disposed without first being removed with the input manager!
+01-01 06:35:50.919  6671  6692 W SurfaceComposerClient: Sync transaction timed out waiting for commit callback.
+01-01 06:35:51.760  6671  6671 E FrameTracker: force finish cuj, time out: J<IME_INSETS_ANIMATION::0@1@com.adriy.notesbyadriy>
+01-01 06:35:51.886  6671  6671 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+01-01 06:35:51.886  6671  6671 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+01-01 06:35:52.322  6671  6680 W System  : A resource failed to call release.
+01-01 06:35:52.380   839   910 D SplashScreenView: Build android.window.SplashScreenView{e5fc16b V.E...... ......ID 0,0-0,0}
+01-01 06:35:52.380   839   910 D SplashScreenView: Icon: view: null drawable: null size: 0
+01-01 06:35:52.380   839   910 D SplashScreenView: Branding: view: android.view.View{f7624c8 G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+01-01 06:35:52.388  6671  6671 D LifecycleMonitor: Lifecycle status change: com.aidriy.app.MainActivity@fe966e in: PAUSED
+01-01 06:35:52.392  6671  6671 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=com.aidriy.app.MainActivity@fe966e
+01-01 06:35:52.411   404   404 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+01-01 06:35:52.639  6763  6784 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+01-01 06:35:52.775   527   546 W ziparchive: Unable to open '/data/app/~~C36dZ1sI3TGYhhyuL09tuQ==/com.adriy.notesbyadriy.test-FRgmDR3fwr9F33u8hKKLwQ==/base.dm': No such file or directory
+01-01 06:35:52.778   527   546 I ActivityTaskManager: Displayed com.adriy.notesbyadriy.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity for user 0: +404ms
+01-01 06:35:52.789   527  1684 W AppSearchIcing: icing-search-engine.cc:283: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OneSearchZeroStateGoogleSuggestions/default, zp) not found.
+01-01 06:35:52.792  6123  6163 D OneSearchSuggestProvider: Created the binder channel successfully for end point service =com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService , mChannel=z1{delegate=s1{logId=25, target=directaddress:///AndroidComponentAddress%5BIntent%20%7B%20act=grpc.io.action.BIND%20cmp=com.google.android.googlequicksearchbox/com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService%20%7D%5D}} , mOneSearchConnection=X1.T@57f8710
+01-01 06:35:52.793   404   404 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+01-01 06:35:52.801  1647  2067 I AiAiEcho: Predicting[0]:
+01-01 06:35:52.801  1647  2067 I AiAiEcho: EchoTargets:
+01-01 06:35:52.801  1647  2067 I AiAiEcho: Filtered by AiAi flag check:
+01-01 06:35:52.801  1647  2067 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+01-01 06:35:52.802  1647  2067 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+01-01 06:35:52.803  6671  6671 D LifecycleMonitor: Lifecycle status change: com.aidriy.app.MainActivity@fe966e in: STOPPED
+01-01 06:35:52.803  6671  6671 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=com.aidriy.app.MainActivity@fe966e
+01-01 06:35:52.848  1743  1743 I A       : Created gRPC endpoint to "search" for service class com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService
+01-01 06:35:52.849  1682  1682 I GsaVoiceInteractionSrv: Handling ACTION_START_HOTWORD
+01-01 06:35:52.850  1682  2382 I GsaVoiceInteractionSrv: disregardVoiceMatch: false
+01-01 06:35:52.850  1682  2382 I GsaVoiceInteractionSrv: Cannot start hotword, hotword has been explicitly disabled.
+01-01 06:35:52.887  6671  6671 D LifecycleMonitor: Lifecycle status change: com.aidriy.app.MainActivity@fe966e in: DESTROYED
+01-01 06:35:52.888  6671  6671 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+01-01 06:35:52.897  6671  6692 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@1dabbca]
+01-01 06:35:52.899  6671  6671 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@f2d5d19
+01-01 06:35:52.919   527  2203 W InputManager-JNI: Input channel object '3945a88 com.adriy.notesbyadriy/com.aidriy.app.MainActivity (client)' was disposed without first being removed with the input manager!
+01-01 06:35:52.975  6671  6692 I TestRunner: finished: catatan_tab_lists_notes_and_reader_ticks_tasks(com.aidriy.app.ui.DataFlowsTest)

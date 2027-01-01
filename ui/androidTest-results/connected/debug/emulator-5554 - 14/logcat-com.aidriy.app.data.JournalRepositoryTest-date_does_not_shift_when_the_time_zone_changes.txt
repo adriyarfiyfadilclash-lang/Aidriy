@@ -1,0 +1,2 @@
+01-01 06:35:23.440  6671  6692 I TestRunner: started: date_does_not_shift_when_the_time_zone_changes(com.aidriy.app.data.JournalRepositoryTest)
+01-01 06:35:23.466  6671  6692 I TestRunner: finished: date_does_not_shift_when_the_time_zone_changes(com.aidriy.app.data.JournalRepositoryTest)

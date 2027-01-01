@@ -1,0 +1,2 @@
+01-01 06:35:23.740  6671  6692 I TestRunner: started: tags_are_reused_filterable_and_pruned_after_delete(com.aidriy.app.data.NoteRepositoryTest)
+01-01 06:35:23.789  6671  6692 I TestRunner: finished: tags_are_reused_filterable_and_pruned_after_delete(com.aidriy.app.data.NoteRepositoryTest)

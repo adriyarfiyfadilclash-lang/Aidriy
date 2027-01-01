@@ -1,0 +1,58 @@
+01-01 06:35:23.959  6671  6692 I TestRunner: started: global_search_covers_notes_ideas_journal_and_archived_notes(com.aidriy.app.data.SearchAndTransactionTest)
+01-01 06:35:23.991   527  2005 D ConnectivityService: requestNetwork for uid/pid:10132/1743 activeRequest: null callbackRequest: 167 [NetworkRequest [ REQUEST id=167, [ Transports: CELLULAR Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN&NOT_VCN_MANAGED Uid: 10132 RequestorUid: 10132 RequestorPkg: com.google.android.googlequicksearchbox UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+01-01 06:35:24.001   339   339 I netd    : networkSetPermissionForNetwork(101, 0) <7.17ms>
+01-01 06:35:24.005   527   769 D ConnectivityService: NetReassign [167 : null → 101] [c 0] [a 12] [i 1]
+01-01 06:35:24.005   527   769 D ConnectivityService: reportNetworkConnectivity(100, false) by 10132
+01-01 06:35:24.014  1003  1997 D NetworkMonitor/100: Forcing reevaluation for UID 10132. Dns signal count: 0
+01-01 06:35:24.016  1003  6801 D TrafficStats: tagSocket(6) with statsTag=0xffffff81, statsUid=-1
+01-01 06:35:24.018  1003  6801 D TrafficStats: tagSocket(6) with statsTag=0xffffff81, statsUid=-1
+01-01 06:35:24.019   339  6803 I resolv  : ResNSendHandler::run: 0 / {100 983140 100 983140 1073 1}
+01-01 06:35:24.020   339  6803 I resolv  : res_nsend: used send_dg 256 terrno: 0
+01-01 06:35:24.023  1003  6802 D TrafficStats: tagSocket(108) with statsTag=0xffffff81, statsUid=-1
+01-01 06:35:24.024  1003  6802 D TrafficStats: tagSocket(108) with statsTag=0xffffff81, statsUid=-1
+01-01 06:35:24.025   339  6804 I resolv  : ResNSendHandler::run: 0 / {100 983140 100 983140 1073 1}
+01-01 06:35:24.027   339  6804 I resolv  : res_nsend: used send_dg 160 terrno: 0
+01-01 06:35:24.028  1003  1003 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+01-01 06:35:24.028  1003  1003 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+01-01 06:35:24.029  1003  1003 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+01-01 06:35:24.029  1003  1003 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+01-01 06:35:24.030  1003  1003 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+01-01 06:35:24.030  1003  1003 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+01-01 06:35:24.031  1003  1003 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+01-01 06:35:24.031  1003  1003 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+01-01 06:35:24.031  1003  1003 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+01-01 06:35:24.032  1003  1003 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+01-01 06:35:24.033  1003  1003 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+01-01 06:35:24.033  1003  1003 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+01-01 06:35:24.034  1003  1003 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+01-01 06:35:24.035  1003  1003 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+01-01 06:35:24.035  1003  1003 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+01-01 06:35:24.036  1003  1003 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+01-01 06:35:24.037  1003  6801 D NetworkMonitor/100: PROBE_DNS www.google.com 20ms OK 142.251.153.119,142.251.152.119,142.251.150.119,142.251.157.119,142.251.151.119,142.251.155.119,142.251.156.119,142.251.154.119,2001:4860:4826:7700::,2001:4860:4829:7700::,2001:4860:482b:7700::,2001:4860:482c:7700::,2001:4860:482d:7700::,2001:4860:4827:7700::,2001:4860:482a:7700::,2001:4860:4828:7700::
+01-01 06:35:24.038   339  6805 I resolv  : GetAddrInfoHandler::run: {100 983140 100 983140 1073 1}
+01-01 06:35:24.039   339  6806 I resolv  : ResNSendHandler::run: 0 / {100 983140 100 983140 1073 1}
+01-01 06:35:24.040   339  6807 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+01-01 06:35:24.040   339  6807 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7687f2116650
+01-01 06:35:24.040   339  6807 I resolv  : doQuery: rcode=0, ancount=8, return value=256
+01-01 06:35:24.041   339  6809 I resolv  : ResNSendHandler::run: 0 / {100 983140 100 983140 1073 1}
+01-01 06:35:24.044   339  6808 I resolv  : res_nmkquery: (QUERY, IN, A)
+01-01 06:35:24.044   339  6808 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7688a2111c30
+01-01 06:35:24.044   339  6808 I resolv  : doQuery: rcode=0, ancount=8, return value=160
+01-01 06:35:24.045  1003  6801 D TrafficStats: tagSocket(68) with statsTag=0xffffff81, statsUid=-1
+01-01 06:35:24.047   339  6806 I resolv  : res_nsend: used send_dg 75 terrno: 0
+01-01 06:35:24.047   339  6809 I resolv  : res_nsend: used send_dg 63 terrno: 0
+01-01 06:35:24.048  1003  1003 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+01-01 06:35:24.048  1003  1003 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
+01-01 06:35:24.049  1003  6802 D NetworkMonitor/100: PROBE_DNS connectivitycheck.gstatic.com 25ms OK 142.251.150.120,2001:4860:4826:7800::
+01-01 06:35:24.050   339  6811 I resolv  : GetAddrInfoHandler::run: {100 983140 100 983140 1073 1}
+01-01 06:35:24.051   339  6812 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+01-01 06:35:24.051   339  6812 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7688e210b350
+01-01 06:35:24.051   339  6812 I resolv  : doQuery: rcode=0, ancount=1, return value=75
+01-01 06:35:24.057   339  6813 I resolv  : res_nmkquery: (QUERY, IN, A)
+01-01 06:35:24.057   339  6813 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7688e210c770
+01-01 06:35:24.057   339  6813 I resolv  : doQuery: rcode=0, ancount=1, return value=63
+01-01 06:35:24.058  1003  6802 D TrafficStats: tagSocket(6) with statsTag=0xffffff81, statsUid=-1
+01-01 06:35:24.066  1003  6801 D NetworkMonitor/100: PROBE_HTTPS https://www.google.com/generate_204 time=28ms ret=204 request={Connection=[close], User-Agent=[Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.32 Safari/537.36]} headers={null=[HTTP/1.1 204 No Content], Alt-Svc=[h3=":443"; ma=2592000,h3-29=":443"; ma=2592000], Connection=[close], Content-Length=[0], Cross-Origin-Resource-Policy=[cross-origin], Date=[Fri, 01 Jan 2027 06:35:24 GMT], X-Android-Received-Millis=[1798785324065], X-Android-Response-Source=[NETWORK 204], X-Android-Selected-Protocol=[http/1.1], X-Android-Sent-Millis=[1798785324061]}
+01-01 06:35:24.067  1003  6800 D NetworkMonitor/100: isCaptivePortal: isSuccessful()=true isPortal()=false RedirectUrl=null isPartialConnectivity()=false Time=52ms
+01-01 06:35:24.069   527   769 D ConnectivityService: [100 WIFI] validation passed
+01-01 06:35:24.070  6671  6692 I TestRunner: finished: global_search_covers_notes_ideas_journal_and_archived_notes(com.aidriy.app.data.SearchAndTransactionTest)

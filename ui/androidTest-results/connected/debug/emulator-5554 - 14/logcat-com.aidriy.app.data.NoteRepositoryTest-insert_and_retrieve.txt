@@ -1,0 +1,2 @@
+01-01 06:35:23.790  6671  6692 I TestRunner: started: insert_and_retrieve(com.aidriy.app.data.NoteRepositoryTest)
+01-01 06:35:23.806  6671  6692 I TestRunner: finished: insert_and_retrieve(com.aidriy.app.data.NoteRepositoryTest)

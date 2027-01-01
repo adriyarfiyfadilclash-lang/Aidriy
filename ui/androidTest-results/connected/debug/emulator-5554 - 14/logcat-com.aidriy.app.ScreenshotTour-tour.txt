@@ -1,0 +1,1231 @@
+01-01 06:34:18.538  6671  6692 I TestRunner: started: tour(com.aidriy.app.ScreenshotTour)
+01-01 06:34:18.558  6671  6692 W FileTestStorage: Output properties is not supported.
+01-01 06:34:18.558  6671  6692 I Tracing : Tracer added: class androidx.test.platform.tracing.AndroidXTracer
+01-01 06:34:18.563  6671  6671 D EventInjectionStrategy: Creating injection strategy with input manager.
+01-01 06:34:18.563  6671  6671 W iy.notesbyadriy: Accessing hidden method Landroid/hardware/input/InputManager;->getInstance()Landroid/hardware/input/InputManager; (unsupported, reflection, allowed)
+01-01 06:34:18.564  6671  6671 W iy.notesbyadriy: Accessing hidden method Landroid/hardware/input/InputManager;->injectInputEvent(Landroid/view/InputEvent;I)Z (unsupported, reflection, allowed)
+01-01 06:34:18.564  6671  6671 W iy.notesbyadriy: Accessing hidden field Landroid/hardware/input/InputManager;->INJECT_INPUT_EVENT_MODE_WAIT_FOR_FINISH:I (unsupported, reflection, allowed)
+01-01 06:34:18.570  6671  6671 W iy.notesbyadriy: Accessing hidden method Landroid/os/MessageQueue;->next()Landroid/os/Message; (unsupported, reflection, allowed)
+01-01 06:34:18.570  6671  6671 W iy.notesbyadriy: Accessing hidden field Landroid/os/MessageQueue;->mMessages:Landroid/os/Message; (unsupported, reflection, allowed)
+01-01 06:34:18.570  6671  6671 W iy.notesbyadriy: Accessing hidden method Landroid/os/Message;->recycleUnchecked()V (unsupported, reflection, allowed)
+01-01 06:34:18.571  6671  6692 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@9302ae]
+01-01 06:34:18.584  6671  6692 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+01-01 06:34:18.604   839   910 D SplashScreenView: Build android.window.SplashScreenView{152b8a5 V.E...... ......ID 0,0-0,0}
+01-01 06:34:18.604   839   910 D SplashScreenView: Icon: view: null drawable: null size: 0
+01-01 06:34:18.604   839   910 D SplashScreenView: Branding: view: android.view.View{919147a G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+01-01 06:34:18.640  6671  6671 D LifecycleMonitor: Lifecycle status change: com.aidriy.app.MainActivity@a0af33f in: PRE_ON_CREATE
+01-01 06:34:18.641  6671  6671 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+01-01 06:34:18.642  6671  6707 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+01-01 06:34:18.643   404   404 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+01-01 06:34:18.645  6671  6707 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+01-01 06:34:18.646  6671  6707 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+01-01 06:34:18.712  6123  6143 D EGL_emulation: app_time_stats: avg=2905.28ms min=2905.28ms max=2905.28ms count=1
+01-01 06:34:18.808  1682  1682 I GsaVoiceInteractionSrv: Handling ACTION_STOP_HOTWORD
+01-01 06:34:18.811  1682  2381 E HwDetectorWithState: a: 3
+01-01 06:34:18.888  6671  6671 D LifecycleMonitor: Lifecycle status change: com.aidriy.app.MainActivity@a0af33f in: CREATED
+01-01 06:34:18.888  6671  6671 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=com.aidriy.app.MainActivity@a0af33f
+01-01 06:34:18.897  6671  6671 D LifecycleMonitor: Lifecycle status change: com.aidriy.app.MainActivity@a0af33f in: STARTED
+01-01 06:34:18.897  6671  6671 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=com.aidriy.app.MainActivity@a0af33f
+01-01 06:34:18.899  6671  6671 D LifecycleMonitor: Lifecycle status change: com.aidriy.app.MainActivity@a0af33f in: RESUMED
+01-01 06:34:18.899  6671  6671 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=com.aidriy.app.MainActivity@a0af33f
+01-01 06:34:18.902  6671  6671 D CompatibilityChangeReporter: Compat change id reported: 237531167; UID 10192; state: DISABLED
+01-01 06:34:18.903  6671  6671 W OpenGLRenderer: Unknown dataspace 0
+01-01 06:34:19.067   839   839 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+01-01 06:34:19.098   839   923 D EGL_emulation: app_time_stats: avg=19049.60ms min=19049.60ms max=19049.60ms count=1
+01-01 06:34:19.121   527  6711 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+01-01 06:34:19.173   839   923 D EGL_emulation: app_time_stats: avg=29139.61ms min=29139.61ms max=29139.61ms count=1
+01-01 06:34:19.263  6671  6671 W iy.notesbyadriy: Method boolean androidx.compose.runtime.snapshots.SnapshotStateList.conditionalUpdate(boolean, kotlin.jvm.functions.Function1) failed lock verification and will run slower.
+01-01 06:34:19.263  6671  6671 W iy.notesbyadriy: Common causes for lock verification issues are non-optimized dex code
+01-01 06:34:19.263  6671  6671 W iy.notesbyadriy: and incorrect proguard optimizations.
+01-01 06:34:19.263  6671  6671 W iy.notesbyadriy: Method boolean androidx.compose.runtime.snapshots.SnapshotStateList.conditionalUpdate$default(androidx.compose.runtime.snapshots.SnapshotStateList, boolean, kotlin.jvm.functions.Function1, int, java.lang.Object) failed lock verification and will run slower.
+01-01 06:34:19.263  6671  6671 W iy.notesbyadriy: Method java.lang.Object androidx.compose.runtime.snapshots.SnapshotStateList.mutate(kotlin.jvm.functions.Function1) failed lock verification and will run slower.
+01-01 06:34:19.265  6671  6671 W iy.notesbyadriy: Method void androidx.compose.runtime.snapshots.SnapshotStateList.update(boolean, kotlin.jvm.functions.Function1) failed lock verification and will run slower.
+01-01 06:34:19.265  6671  6671 W iy.notesbyadriy: Method void androidx.compose.runtime.snapshots.SnapshotStateList.update$default(androidx.compose.runtime.snapshots.SnapshotStateList, boolean, kotlin.jvm.functions.Function1, int, java.lang.Object) failed lock verification and will run slower.
+01-01 06:34:19.363  6671  6705 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+01-01 06:34:19.385   137   137 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+01-01 06:34:19.385  6671  6705 I Gralloc4: mapper 4.x is not supported
+01-01 06:34:19.787  6671  6671 I Choreographer: Skipped 50 frames!  The application may be doing too much work on its main thread.
+01-01 06:34:19.790   527   546 W ziparchive: Unable to open '/data/app/~~V2zrF1GD4__enKymO6ud9g==/com.adriy.notesbyadriy-2G5oyOfgRky-uc1LN4arUw==/base.dm': No such file or directory
+01-01 06:34:19.793   527   546 I ActivityTaskManager: Displayed com.adriy.notesbyadriy/com.aidriy.app.MainActivity for user 0: +1s196ms
+01-01 06:34:19.806  6671  6685 I OpenGLRenderer: Davey! duration=883ms; Flags=1, FrameTimelineVsyncId=20978, IntendedVsync=508302136437, Vsync=508302136437, InputEventId=0, HandleInputStart=508309788217, AnimationStart=508309823253, PerformTraversalsStart=508309826408, DrawStart=508793073472, FrameDeadline=508318803103, FrameInterval=508309762679, FrameStartTime=16666666, SyncQueued=508806744196, SyncStart=508807002078, IssueDrawCommandsStart=508807483375, SwapBuffers=509062832137, FrameCompleted=509185703649, DequeueBufferDuration=3737, QueueBufferDuration=384357, GpuCompleted=509185703649, SwapBuffersCompleted=509173742373, DisplayPresentTime=35188667071148, CommandSubmissionCompleted=509062832137,
+01-01 06:34:19.814  6123  6163 D OneSearchSuggestProvider: Shut down the binder channel
+01-01 06:34:19.815  6123  6571 I IPCThreadState: oneway function results for code 2 on binder at 0x710785e14110 will be dropped but finished with status UNKNOWN_TRANSACTION
+01-01 06:34:19.826  6123  6151 I ImeTracker: com.google.android.apps.nexuslauncher:599d4ed7: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+01-01 06:34:19.836   839   909 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@8517d34
+01-01 06:34:19.837  1031  1322 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+01-01 06:34:19.837  1031  1322 D BtGatt.ScanManager: uid 10131 isForeground true scanMode 1
+01-01 06:34:19.837  1031  1322 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+01-01 06:34:19.842  5654  5666 I FontLog : Received query Noto Color Emoji Compat, URI content://com.google.android.gms.fonts [CONTEXT service_id=132 ]
+01-01 06:34:19.842  5654  5666 I FontLog : Query [emojicompat-emoji-font] resolved to {Noto Color Emoji Compat, wdth 100.0, wght 400, ital 0.0, bestEffort false} [CONTEXT service_id=132 ]
+01-01 06:34:19.847   527   540 I ImeTracker: com.google.android.apps.nexuslauncher:599d4ed7: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 06:34:19.848   527   924 W InputManager-JNI: Input channel object '8bde4b7 Splash Screen com.adriy.notesbyadriy (client)' was disposed without first being removed with the input manager!
+01-01 06:34:19.850   527  2005 I ImeTracker: com.adriy.notesbyadriy:f9f50a3c: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-01 06:34:19.851   527  2005 I ImeTracker: com.adriy.notesbyadriy:f9f50a3c: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 06:34:19.856  5654  5666 I FontLog : Fetch {Noto Color Emoji Compat, wdth 100.0, wght 400, ital 0.0, bestEffort false} end status Status{statusCode=SUCCESS, resolution=null} [CONTEXT service_id=132 ]
+01-01 06:34:19.863  1031  1322 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+01-01 06:34:19.863  1031  1322 D BtGatt.ScanManager: uid 10131 isForeground true scanMode 1
+01-01 06:34:19.866  1031  1322 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+01-01 06:34:19.910  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+01-01 06:34:19.913  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+01-01 06:34:19.914  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.adriy.notesbyadriy fieldId=0 fieldName=null extras=null}, false)
+01-01 06:34:19.914  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+01-01 06:34:19.920  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+01-01 06:34:19.950  5654  5828 I FontLog : Pulling font file for id = 6, cache size = 5 [CONTEXT service_id=132 ]
+01-01 06:34:19.953  5654  5828 I FontLog : Pulling font file for id = 6, cache size = 5 [CONTEXT service_id=132 ]
+01-01 06:34:20.470   527   762 E WifiStaIfaceAidlImpl: installApfPacketFilter failed with service-specific exception: android.os.ServiceSpecificException:  (code 4)
+01-01 06:34:21.425   839   839 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+01-01 06:34:21.505  6671  6671 I Choreographer: Skipped 34 frames!  The application may be doing too much work on its main thread.
+01-01 06:34:21.618  6671  6671 D CompatibilityChangeReporter: Compat change id reported: 247079863; UID 10192; state: ENABLED
+01-01 06:34:22.097  6671  6705 D EGL_emulation: app_time_stats: avg=767.33ms min=47.56ms max=1676.22ms count=3
+01-01 06:34:22.155  6671  6683 I OpenGLRenderer: Davey! duration=1184ms; Flags=0, FrameTimelineVsyncId=21275, IntendedVsync=510318803023, Vsync=510885469667, InputEventId=0, HandleInputStart=510897867408, AnimationStart=510897869943, PerformTraversalsStart=510897991199, DrawStart=510928968910, FrameDeadline=510335469689, FrameInterval=510897652638, FrameStartTime=16666666, SyncQueued=510965914329, SyncStart=510965957068, IssueDrawCommandsStart=510966047566, SwapBuffers=511390847457, FrameCompleted=511502939377, DequeueBufferDuration=3406, QueueBufferDuration=290823, GpuCompleted=511502939377, SwapBuffersCompleted=511489481951, DisplayPresentTime=35197257041485, CommandSubmissionCompleted=511390847457,
+01-01 06:34:22.535  6671  6692 I UiAutomation: Initialized for user 0 on display 0
+01-01 06:34:22.539  1647  3848 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+01-01 06:34:22.540  1647  2067 I AiAiEcho: Predicting[0]:
+01-01 06:34:22.540  1647  2067 I AiAiEcho: EchoTargets:
+01-01 06:34:22.540  1647  2067 I AiAiEcho: Filtered by AiAi flag check:
+01-01 06:34:22.540  1647  2067 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+01-01 06:34:22.540  1647  2067 I AiAiEcho: Predicting[0]:
+01-01 06:34:22.540  1647  2067 I AiAiEcho: EchoTargets:
+01-01 06:34:22.540  1647  2067 I AiAiEcho: Filtered by AiAi flag check:
+01-01 06:34:22.540  1647  2067 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+01-01 06:34:22.541  1647  2067 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+01-01 06:34:22.541  1647  2067 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+01-01 06:34:22.541   839   839 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+01-01 06:34:22.542  1743  2274 I A       : NGA disabled since it's running Panthera and at least one a11y feature is on.
+01-01 06:34:22.542  1743  2274 I A       : Nga state changed to NgaStateDetails{state=DISABLED, isSpecialExperience=false}
+01-01 06:34:22.551  1682  5368 I A       : APA or Classic session decision: SessionDecision(sessionVariance=CLASSIC, platformVariance=CLASSIC, justification=CURRENT_PLATFORM_VARIANCE).
+01-01 06:34:22.552  1682  5368 I A       : [Memory] eligibility: StashEligibility{4}
+01-01 06:34:22.552  1682  2416 I A       : Unsubscribed to apa or classic variant change.
+01-01 06:34:22.573  6671  6722 V UiAutomation: Init UiAutomation@6ee8d53[id=2, displayId=0, flags=0]
+01-01 06:34:22.581   137   137 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+01-01 06:34:22.581  6659  6669 I Gralloc4: mapper 4.x is not supported
+01-01 06:34:22.624  6659  6726 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+01-01 06:34:22.627  6659  6726 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+01-01 06:34:22.629  6659  6726 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+01-01 06:34:22.645  6659  6726 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+01-01 06:34:22.921  6671  6671 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+01-01 06:34:22.921  6671  6671 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+01-01 06:34:23.042  6671  6671 D CompatibilityChangeReporter: Compat change id reported: 289878283; UID 10192; state: ENABLED
+01-01 06:34:23.410  6671  6671 I Choreographer: Skipped 30 frames!  The application may be doing too much work on its main thread.
+01-01 06:34:23.461  6671  6705 D EGL_emulation: app_time_stats: avg=454.84ms min=109.38ms max=879.25ms count=3
+01-01 06:34:23.911  6671  6728 D ProfileInstaller: Installing profile for com.adriy.notesbyadriy
+01-01 06:34:24.026  6659  6667 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+01-01 06:34:24.029  6659  6667 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+01-01 06:34:24.029  6659  6667 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+01-01 06:34:24.029  6659  6667 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+01-01 06:34:24.029  6659  6667 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+01-01 06:34:24.029  6659  6667 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+01-01 06:34:24.029  6659  6667 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+01-01 06:34:24.029  6659  6667 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+01-01 06:34:24.029  6659  6667 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+01-01 06:34:24.029  6659  6667 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+01-01 06:34:24.427   839   839 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+01-01 06:34:24.527  6671  6705 D EGL_emulation: app_time_stats: avg=128.15ms min=19.16ms max=624.69ms count=8
+01-01 06:34:25.734  6671  6705 D EGL_emulation: app_time_stats: avg=200.92ms min=35.97ms max=666.11ms count=6
+01-01 06:34:25.889   527   769 D ConnectivityService: NetReassign [no changes] [c 0] [a 0] [i 1]
+01-01 06:34:25.922  6671  6731 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+01-01 06:34:26.493   527  2005 D WifiNl80211Manager: Scan result ready event
+01-01 06:34:26.493   527  2005 D WifiNative: Scan result ready event
+01-01 06:34:26.618  1031  1322 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+01-01 06:34:26.618  1031  1322 D BtGatt.ScanManager: uid 10131 isForeground true scanMode 1
+01-01 06:34:26.618  1031  1322 D BtGatt.ScanManager: uid 10131 isForeground true scanMode -1
+01-01 06:34:27.134  6659  6667 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+01-01 06:34:27.134  6659  6667 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+01-01 06:34:27.134  6659  6667 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+01-01 06:34:27.134  6659  6667 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+01-01 06:34:27.134  6659  6667 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+01-01 06:34:27.134  6659  6667 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+01-01 06:34:27.134  6659  6667 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+01-01 06:34:27.134  6659  6667 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+01-01 06:34:27.134  6659  6667 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+01-01 06:34:27.134  6659  6667 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+01-01 06:34:27.325  6671  6671 W iy.notesbyadriy: Method java.lang.Object androidx.compose.runtime.snapshots.SnapshotStateMap.mutate(kotlin.jvm.functions.Function1) failed lock verification and will run slower.
+01-01 06:34:27.325  6671  6671 W iy.notesbyadriy: Method void androidx.compose.runtime.snapshots.SnapshotStateMap.update(kotlin.jvm.functions.Function1) failed lock verification and will run slower.
+01-01 06:34:27.326  6671  6671 W iy.notesbyadriy: Method boolean androidx.compose.runtime.snapshots.SnapshotStateMap.removeIf$runtime_release(kotlin.jvm.functions.Function1) failed lock verification and will run slower.
+01-01 06:34:27.402  6671  6705 D EGL_emulation: app_time_stats: avg=415.93ms min=45.45ms max=781.24ms count=4
+01-01 06:34:28.663  6671  6705 D EGL_emulation: app_time_stats: avg=630.12ms min=232.18ms max=1028.06ms count=2
+01-01 06:34:28.681  6671  6671 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+01-01 06:34:28.681  6671  6671 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+01-01 06:34:28.720  6671  6671 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+01-01 06:34:28.720  6671  6671 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+01-01 06:34:28.939   839   839 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+01-01 06:34:28.944   527  2005 I ImeTracker: com.adriy.notesbyadriy:54c44e6b: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-01 06:34:28.944   527  2005 I ImeTracker: com.adriy.notesbyadriy:54c44e6b: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 06:34:28.962  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+01-01 06:34:28.963  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+01-01 06:34:28.963  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.adriy.notesbyadriy fieldId=0 fieldName=null extras=null}, false)
+01-01 06:34:28.963  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+01-01 06:34:28.963  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+01-01 06:34:30.237  6659  6667 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+01-01 06:34:30.237  6659  6667 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+01-01 06:34:30.237  6659  6667 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+01-01 06:34:30.237  6659  6667 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+01-01 06:34:30.237  6659  6667 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+01-01 06:34:30.237  6659  6667 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+01-01 06:34:30.237  6659  6667 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+01-01 06:34:30.237  6659  6667 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+01-01 06:34:30.237  6659  6667 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+01-01 06:34:30.237  6659  6667 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+01-01 06:34:30.363  6671  6671 I ViewInteraction: Performing 'send keyCode: 4, metaState: 0 key event' action on view view.getRootView() to equal view
+01-01 06:34:30.377  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onKeyDown():2444 Received KEYCODE_BACK. isAllViewsInvisible=false
+01-01 06:34:30.413  6671  6705 D EGL_emulation: app_time_stats: avg=530.10ms min=105.08ms max=1021.53ms count=3
+01-01 06:34:30.619  6671  6671 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@482139e
+01-01 06:34:30.630   527  2005 W InputManager-JNI: Input channel object '7353468 com.adriy.notesbyadriy/com.aidriy.app.MainActivity (client)' was disposed without first being removed with the input manager!
+01-01 06:34:30.662   527   598 I ImeTracker: com.adriy.notesbyadriy:ac898b71: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-01 06:34:30.663   527   598 I ImeTracker: com.adriy.notesbyadriy:ac898b71: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 06:34:30.665  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+01-01 06:34:30.666  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+01-01 06:34:30.666  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.adriy.notesbyadriy fieldId=0 fieldName=null extras=null}, false)
+01-01 06:34:30.666  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+01-01 06:34:30.666  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+01-01 06:34:30.739  6671  6705 D EGL_emulation: app_time_stats: avg=409.71ms min=70.37ms max=1327.21ms count=5
+01-01 06:34:30.741  6671  6671 I KeyEventActionBase: Back was pressed but there was no Activity stage transition in 150ms. Pressing back may trigger an activity stage transition if the activity is finished as a result. However, the activity may handle the back behavior in any number of other ways internally as well, such as popping the fragment back stack, dismissing a dialog, otherwise manually transacting fragments, etc.
+01-01 06:34:31.191  6671  6671 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+01-01 06:34:31.191  6671  6671 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+01-01 06:34:31.222  6671  6671 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+01-01 06:34:31.222  6671  6671 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+01-01 06:34:31.240  1031  1322 D BtGatt.ScanManager: regularScanTimeout - client scan time was too long
+01-01 06:34:31.244  1031  1322 W BtGatt.ScanManager: Moving filtered scan client to downgraded scan (scannerId 2)
+01-01 06:34:31.245  1031  1322 D BtGatt.ScanManager: configureRegularScanParams() - queue=3
+01-01 06:34:31.246  1031  1322 I bt_stack: [INFO:le_scanning_manager.cc(168)] Scan in shim layer stopped
+01-01 06:34:31.263  1031  1322 D BtGatt.ScanManager: Start gattClientScanNative with old scanMode 1 new scanMode 0 ( in MS: 1400 / 140, in scan unit: 2240 / 224 ) [ScanClient scanModeApp 1 scanModeUsed 0 [appScanStats com.google.uid.shared:10131]]
+01-01 06:34:31.263  1031  1322 I bt_stack: [INFO:le_scanning_manager.cc(346)] SetScanParameters in shim layer
+01-01 06:34:31.263  1031  1322 I bt_stack: [INFO:le_scanning_manager.cc(168)] Scan in shim layer started
+01-01 06:34:31.269  1031  1229 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:193 unregister_client: Client unregistered
+01-01 06:34:31.269  1031  1229 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:197 unregister_client: Cancelled address rotation alarm
+01-01 06:34:31.269  1031  1259 D BtGatt.GattService: onScanParamSetupCompleted : 0
+01-01 06:34:31.275  1031  1229 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_scanning_manager.cc:588 stop_scan: Scanning already stopped, return!
+01-01 06:34:31.276  1031  1229 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:175 register_client: Scheduled address rotation for first client registered
+01-01 06:34:31.276  1031  1229 I bluetooth: packages/modules/Bluetooth/system/gd/hci/le_address_manager.cc:178 register_client: Client registered
+01-01 06:34:31.370  5714  5714 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.feedback.internal.IFeedbackService dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+01-01 06:34:31.545   527  2005 I ImeTracker: com.adriy.notesbyadriy:9fdb8991: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-01 06:34:31.549   527  2005 I ImeTracker: com.adriy.notesbyadriy:9fdb8991: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 06:34:31.550  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+01-01 06:34:31.560  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+01-01 06:34:31.560  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.adriy.notesbyadriy fieldId=0 fieldName=null extras=null}, false)
+01-01 06:34:31.560  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+01-01 06:34:31.593  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+01-01 06:34:31.860  6671  6705 D EGL_emulation: app_time_stats: avg=183.68ms min=35.35ms max=439.41ms count=6
+01-01 06:34:32.810  6671  6671 I ViewInteraction: Performing 'send keyCode: 4, metaState: 0 key event' action on view view.getRootView() to equal view
+01-01 06:34:32.819  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onKeyDown():2444 Received KEYCODE_BACK. isAllViewsInvisible=false
+01-01 06:34:32.840  6671  6705 D EGL_emulation: app_time_stats: avg=472.17ms min=62.03ms max=1050.53ms count=3
+01-01 06:34:33.026  6671  6671 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@2545e82
+01-01 06:34:33.035   527  2005 W InputManager-JNI: Input channel object '98ad347 com.adriy.notesbyadriy/com.aidriy.app.MainActivity (client)' was disposed without first being removed with the input manager!
+01-01 06:34:33.065   527   824 I ImeTracker: com.adriy.notesbyadriy:70c0ce36: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-01 06:34:33.065   527   824 I ImeTracker: com.adriy.notesbyadriy:70c0ce36: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 06:34:33.067  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+01-01 06:34:33.067  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+01-01 06:34:33.067  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.adriy.notesbyadriy fieldId=0 fieldName=null extras=null}, false)
+01-01 06:34:33.068  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+01-01 06:34:33.068  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+01-01 06:34:33.137  6671  6671 I KeyEventActionBase: Back was pressed but there was no Activity stage transition in 150ms. Pressing back may trigger an activity stage transition if the activity is finished as a result. However, the activity may handle the back behavior in any number of other ways internally as well, such as popping the fragment back stack, dismissing a dialog, otherwise manually transacting fragments, etc.
+01-01 06:34:33.142  6671  6705 D EGL_emulation: app_time_stats: avg=1281.68ms min=1281.68ms max=1281.68ms count=1
+01-01 06:34:33.586  6671  6671 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+01-01 06:34:33.586  6671  6671 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+01-01 06:34:33.615  6671  6671 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+01-01 06:34:33.615  6671  6671 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+01-01 06:34:33.811   527  2005 I ImeTracker: com.adriy.notesbyadriy:e0773481: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-01 06:34:33.811   527  2005 I ImeTracker: com.adriy.notesbyadriy:e0773481: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 06:34:33.812  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+01-01 06:34:33.813  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+01-01 06:34:33.814  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.adriy.notesbyadriy fieldId=0 fieldName=null extras=null}, false)
+01-01 06:34:33.814  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+01-01 06:34:33.814  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+01-01 06:34:34.981  6659  6667 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+01-01 06:34:34.981  6659  6667 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+01-01 06:34:34.981  6659  6667 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+01-01 06:34:34.981  6659  6667 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+01-01 06:34:34.981  6659  6667 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+01-01 06:34:34.981  6659  6667 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+01-01 06:34:34.981  6659  6667 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+01-01 06:34:34.981  6659  6667 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+01-01 06:34:34.981  6659  6667 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+01-01 06:34:34.981  6659  6667 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+01-01 06:34:35.024  6671  6678 W iy.notesbyadriy: Cleared Reference was only reachable from finalizer (only reported once)
+01-01 06:34:35.101  6671  6671 I ViewInteraction: Performing 'send keyCode: 4, metaState: 0 key event' action on view view.getRootView() to equal view
+01-01 06:34:35.111  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onKeyDown():2444 Received KEYCODE_BACK. isAllViewsInvisible=false
+01-01 06:34:35.139  6671  6705 D EGL_emulation: app_time_stats: avg=484.50ms min=57.29ms max=1029.64ms count=3
+01-01 06:34:35.325  6671  6671 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@f2ab737
+01-01 06:34:35.332   527  2005 W InputManager-JNI: Input channel object '80b857d com.adriy.notesbyadriy/com.aidriy.app.MainActivity (client)' was disposed without first being removed with the input manager!
+01-01 06:34:35.364   527  2005 I ImeTracker: com.adriy.notesbyadriy:ed50558c: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-01 06:34:35.364   527  2005 I ImeTracker: com.adriy.notesbyadriy:ed50558c: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 06:34:35.365  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+01-01 06:34:35.366  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+01-01 06:34:35.366  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.adriy.notesbyadriy fieldId=0 fieldName=null extras=null}, false)
+01-01 06:34:35.366  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+01-01 06:34:35.366  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+01-01 06:34:35.438  6671  6671 I KeyEventActionBase: Back was pressed but there was no Activity stage transition in 150ms. Pressing back may trigger an activity stage transition if the activity is finished as a result. However, the activity may handle the back behavior in any number of other ways internally as well, such as popping the fragment back stack, dismissing a dialog, otherwise manually transacting fragments, etc.
+01-01 06:34:35.443  6671  6705 D EGL_emulation: app_time_stats: avg=383.61ms min=100.11ms max=1393.86ms count=6
+01-01 06:34:35.842  6671  6671 I ViewInteraction: Performing 'send keyCode: 4, metaState: 0 key event' action on view view.getRootView() to equal view
+01-01 06:34:35.851  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onKeyDown():2444 Received KEYCODE_BACK. isAllViewsInvisible=false
+01-01 06:34:36.170  6671  6671 I KeyEventActionBase: Back was pressed but there was no Activity stage transition in 150ms. Pressing back may trigger an activity stage transition if the activity is finished as a result. However, the activity may handle the back behavior in any number of other ways internally as well, such as popping the fragment back stack, dismissing a dialog, otherwise manually transacting fragments, etc.
+01-01 06:34:36.193  6671  6671 I ViewInteraction: Performing 'send keyCode: 4, metaState: 0 key event' action on view view.getRootView() to equal view
+01-01 06:34:36.205  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onKeyDown():2444 Received KEYCODE_BACK. isAllViewsInvisible=false
+01-01 06:34:36.713  6671  6705 D EGL_emulation: app_time_stats: avg=634.95ms min=552.83ms max=717.07ms count=2
+01-01 06:34:36.718  6671  6671 I KeyEventActionBase: Back was pressed but there was no Activity stage transition in 150ms. Pressing back may trigger an activity stage transition if the activity is finished as a result. However, the activity may handle the back behavior in any number of other ways internally as well, such as popping the fragment back stack, dismissing a dialog, otherwise manually transacting fragments, etc.
+01-01 06:34:36.738   527   824 D ConnectivityService: requestNetwork for uid/pid:10128/2384 activeRequest: null callbackRequest: 165 [NetworkRequest [ REQUEST id=166, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10128 RequestorUid: 10128 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+01-01 06:34:36.740   527   769 D ConnectivityService: NetReassign [166 : null → 100] [c 0] [a 0] [i 1]
+01-01 06:34:36.740   527   762 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=166, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10128 RequestorUid: 10128 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+01-01 06:34:36.740   527   762 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=166, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10128 RequestorUid: 10128 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+01-01 06:34:36.740   527   762 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=166, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10128 RequestorUid: 10128 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+01-01 06:34:36.740   527   762 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=166, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10128 RequestorUid: 10128 RequestorPkg: com.google.android.dialer UnderlyingNetworks: Null] ]
+01-01 06:34:36.758  2384  2384 I DialerConstellationSyncWorker: com.android.dialer.businessvoice.control.worker.ConstellationSyncWorker.startWork:66 starting work
+01-01 06:34:36.759  2384  2758 I DialerCountryCodeProvider: com.android.dialer.businessvoice.verifiedcall.impl.i18n.CountryCodeProvider.getSimCountryCodeInternal:85 returning Redacted-2-chars
+01-01 06:34:36.761  2384  2758 I DialerCachedVerifiedNumberProvider: com.android.dialer.businessvoice.verifiedcall.impl.constellation.CachedVerifiedNumberProvider.refreshConstellationInfo:190 Retrieving constellation info and refreshing the cache.
+01-01 06:34:36.769  5654  6643 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService started execution. cause:4 exec_start_elapsed_seconds: 526 [CONTEXT service_id=218 ]
+01-01 06:34:36.776  5654  6643 V NFC     : this device does not have NFC support
+01-01 06:34:36.776  5654  6643 W TapAndPay: NfcAdapter is null while obtaining CardEmulation instance. [CONTEXT service_id=79 ]
+01-01 06:34:36.776  5654  6643 W TapAndPay: java.lang.NullPointerException: NfcAdapter is null
+01-01 06:34:36.776  5654  6643 W TapAndPay: 	at android.nfc.cardemulation.CardEmulation.getInstance(CardEmulation.java:152)
+01-01 06:34:36.776  5654  6643 W TapAndPay: 	at cdoy.<init>(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+01-01 06:34:36.776  5654  6643 W TapAndPay: 	at com.google.android.gms.tapandpay.hce.task.TapAndPayAidRegistrationTaskOperation.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):5)
+01-01 06:34:36.776  5654  6643 W TapAndPay: 	at com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskChimeraService.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+01-01 06:34:36.776  5654  6643 W TapAndPay: 	at avzs.call(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+01-01 06:34:36.776  5654  6643 W TapAndPay: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+01-01 06:34:36.776  5654  6643 W TapAndPay: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+01-01 06:34:36.776  5654  6643 W TapAndPay: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+01-01 06:34:36.776  5654  6643 W TapAndPay: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+01-01 06:34:36.776  5654  6643 W TapAndPay: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+01-01 06:34:36.776  5654  6643 W TapAndPay: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+01-01 06:34:36.776  5654  6643 W TapAndPay: 	at java.lang.Thread.run(Thread.java:1012)
+01-01 06:34:36.776  5714  5714 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.constellation.service.START pkg=com.google.android.gms }
+01-01 06:34:36.776  5714  5714 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.constellation.service.START pkg=com.google.android.gms }
+01-01 06:34:36.788  5654  6737 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.tapandpay.gcmtask.TapAndPayGcmTaskService finished executing. cause:4 result: 3 elapsed_millis: 49 uptime_millis: 49 exec_start_elapsed_seconds: 526 [CONTEXT service_id=218 ]
+01-01 06:34:36.813  5654  6643 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.auth.account.be.legacy.AuthCronService started execution. cause:5 exec_start_elapsed_seconds: 526 [CONTEXT service_id=218 ]
+01-01 06:34:36.824  5654  6737 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.auth.account.be.legacy.AuthCronService finished executing. cause:5 result: 3 elapsed_millis: 19 uptime_millis: 19 exec_start_elapsed_seconds: 526 [CONTEXT service_id=218 ]
+01-01 06:34:36.853  5714  5714 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+01-01 06:34:36.853  5714  5714 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+01-01 06:34:36.861  5714  5714 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+01-01 06:34:36.862  5714  5790 E constellation: [api_verify_phone_operation] Failed to generate Client Signature
+01-01 06:34:36.862  5714  5790 E constellation: acwp: Stored private key deleted
+01-01 06:34:36.862  5714  5790 E constellation: 	at acos.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+01-01 06:34:36.862  5714  5790 E constellation: 	at acos.d(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+01-01 06:34:36.862  5714  5790 E constellation: 	at acoa.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):22)
+01-01 06:34:36.862  5714  5790 E constellation: 	at acoa.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):12)
+01-01 06:34:36.862  5714  5790 E constellation: 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+01-01 06:34:36.862  5714  5790 E constellation: 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+01-01 06:34:36.862  5714  5790 E constellation: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+01-01 06:34:36.862  5714  5790 E constellation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+01-01 06:34:36.862  5714  5790 E constellation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+01-01 06:34:36.862  5714  5790 E constellation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+01-01 06:34:36.862  5714  5790 E constellation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+01-01 06:34:36.862  5714  5790 E constellation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+01-01 06:34:36.862  5714  5790 E constellation: 	at java.lang.Thread.run(Thread.java:1012)
+01-01 06:34:36.865  2384  2691 W DialerVerifiedNumberProvider: com.android.dialer.businessvoice.verifiedcall.impl.constellation.VerifiedNumberProvider.lambda$getConstellationResponse$1:155 Failed to get constellation token.
+01-01 06:34:36.865  2384  2691 W DialerVerifiedNumberProvider: nkq: 5004:
+01-01 06:34:36.865  2384  2691 W DialerVerifiedNumberProvider: 	at nov.au(PG:1)
+01-01 06:34:36.865  2384  2691 W DialerVerifiedNumberProvider: 	at nnf.g(PG:2)
+01-01 06:34:36.865  2384  2691 W DialerVerifiedNumberProvider: 	at npo.a(Unknown Source:2)
+01-01 06:34:36.865  2384  2691 W DialerVerifiedNumberProvider: 	at npy.dm(PG:9)
+01-01 06:34:36.865  2384  2691 W DialerVerifiedNumberProvider: 	at ncz.onTransact(PG:4)
+01-01 06:34:36.865  2384  2691 W DialerVerifiedNumberProvider: 	at android.os.Binder.execTransactInternal(Binder.java:1344)
+01-01 06:34:36.865  2384  2691 W DialerVerifiedNumberProvider: 	at android.os.Binder.execTransact(Binder.java:1275)
+01-01 06:34:36.869  2384  2691 W DialerConstellationSyncWorker: com.android.dialer.businessvoice.control.worker.ConstellationSyncWorker.lambda$syncConstellation$2:110 Constellation api request failed, status code: 5004
+01-01 06:34:36.869  2384  2682 I WM-WorkerWrapper: Worker result RETRY for Work [ id=5a157bde-c407-40b2-964a-02d77147c83b, tags={ com.google.apps.tiktok.contrib.work.TikTokListenableWorker, TikTokWorker#com.android.dialer.businessvoice.control.worker.ConstellationSyncWorker } ]
+01-01 06:34:37.240  6671  6671 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+01-01 06:34:37.240  6671  6671 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+01-01 06:34:37.292  6671  6677 I iy.notesbyadriy: JIT allocated 77KB for compiled code of void com.aidriy.app.ui.notes.NoteEditorScreenKt.NoteEditorRoute(kotlin.jvm.functions.Function0, kotlin.jvm.functions.Function1, kotlin.jvm.functions.Function0, kotlin.jvm.functions.Function1, kotlin.jvm.functions.Function1, kotlin.jvm.functions.Function1, com.aidriy.app.ui.notes.NoteEditorViewModel, androidx.compose.runtime.Composer, int, int)
+01-01 06:34:37.292  6671  6677 I iy.notesbyadriy: Compiler allocated 8965KB to compile void com.aidriy.app.ui.notes.NoteEditorScreenKt.NoteEditorRoute(kotlin.jvm.functions.Function0, kotlin.jvm.functions.Function1, kotlin.jvm.functions.Function0, kotlin.jvm.functions.Function1, kotlin.jvm.functions.Function1, kotlin.jvm.functions.Function1, com.aidriy.app.ui.notes.NoteEditorViewModel, androidx.compose.runtime.Composer, int, int)
+01-01 06:34:38.058  6671  6705 D EGL_emulation: app_time_stats: avg=268.99ms min=95.20ms max=610.89ms count=5
+01-01 06:34:38.445  6671  6671 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+01-01 06:34:38.445  6671  6671 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+01-01 06:34:38.899   839   839 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+01-01 06:34:39.112  6659  6667 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+01-01 06:34:39.112  6659  6667 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+01-01 06:34:39.112  6659  6667 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+01-01 06:34:39.112  6659  6667 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+01-01 06:34:39.112  6659  6667 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+01-01 06:34:39.112  6659  6667 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+01-01 06:34:39.112  6659  6667 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+01-01 06:34:39.112  6659  6667 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+01-01 06:34:39.112  6659  6667 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+01-01 06:34:39.112  6659  6667 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+01-01 06:34:39.233  6671  6671 I ViewInteraction: Performing 'send keyCode: 4, metaState: 0 key event' action on view view.getRootView() to equal view
+01-01 06:34:39.243  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onKeyDown():2444 Received KEYCODE_BACK. isAllViewsInvisible=false
+01-01 06:34:39.448  6671  6705 D EGL_emulation: app_time_stats: avg=193.10ms min=46.24ms max=739.56ms count=7
+01-01 06:34:39.451  6671  6671 I KeyEventActionBase: Back was pressed but there was no Activity stage transition in 150ms. Pressing back may trigger an activity stage transition if the activity is finished as a result. However, the activity may handle the back behavior in any number of other ways internally as well, such as popping the fragment back stack, dismissing a dialog, otherwise manually transacting fragments, etc.
+01-01 06:34:39.504  6671  6671 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+01-01 06:34:39.504  6671  6671 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+01-01 06:34:40.569  6671  6705 D EGL_emulation: app_time_stats: avg=185.31ms min=25.34ms max=559.17ms count=6
+01-01 06:34:41.380  6659  6667 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+01-01 06:34:41.380  6659  6667 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+01-01 06:34:41.380  6659  6667 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+01-01 06:34:41.380  6659  6667 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+01-01 06:34:41.380  6659  6667 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+01-01 06:34:41.380  6659  6667 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+01-01 06:34:41.380  6659  6667 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+01-01 06:34:41.380  6659  6667 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+01-01 06:34:41.380  6659  6667 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+01-01 06:34:41.380  6659  6667 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+01-01 06:34:41.782  6671  6705 D EGL_emulation: app_time_stats: avg=239.65ms min=35.90ms max=616.96ms count=5
+01-01 06:34:42.803  6671  6678 I iy.notesbyadriy: NativeAlloc concurrent copying GC freed 192213(7111KB) AllocSpace objects, 8(316KB) LOS objects, 49% free, 12MB/24MB, paused 108us,77us total 130.615ms
+01-01 06:34:42.895  6671  6705 D EGL_emulation: app_time_stats: avg=218.24ms min=35.93ms max=647.70ms count=5
+01-01 06:34:43.402  6659  6665 I app_process: NativeAlloc concurrent copying GC freed 191(48KB) AllocSpace objects, 0(0B) LOS objects, 91% free, 146KB/1682KB, paused 5.149ms,5us total 14.327ms
+01-01 06:34:43.402  6659  6667 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+01-01 06:34:43.403  6659  6667 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+01-01 06:34:43.403  6659  6667 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+01-01 06:34:43.403  6659  6667 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+01-01 06:34:43.403  6659  6667 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+01-01 06:34:43.403  6659  6667 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+01-01 06:34:43.403  6659  6667 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+01-01 06:34:43.403  6659  6667 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+01-01 06:34:43.403  6659  6667 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+01-01 06:34:43.403  6659  6667 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+01-01 06:34:44.732  6671  6671 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+01-01 06:34:44.732  6671  6671 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+01-01 06:34:44.969  6671  6705 D EGL_emulation: app_time_stats: avg=253.78ms min=29.36ms max=1172.93ms count=8
+01-01 06:34:45.041   839   923 D EGL_emulation: app_time_stats: avg=4320.21ms min=3.63ms max=25020.19ms count=6
+01-01 06:34:45.223   527  2005 I ImeTracker: com.adriy.notesbyadriy:8f057c1a: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-01 06:34:45.224   527  2005 I ImeTracker: com.adriy.notesbyadriy:8f057c1a: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 06:34:45.233  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+01-01 06:34:45.234  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+01-01 06:34:45.234  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.adriy.notesbyadriy fieldId=0 fieldName=null extras=null}, false)
+01-01 06:34:45.235  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+01-01 06:34:45.243  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+01-01 06:34:45.387   839   923 D EGL_emulation: app_time_stats: avg=26214.19ms min=26214.19ms max=26214.19ms count=1
+01-01 06:34:45.785  6659  6667 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+01-01 06:34:45.785  6659  6667 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+01-01 06:34:45.785  6659  6667 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+01-01 06:34:45.785  6659  6667 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+01-01 06:34:45.785  6659  6667 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+01-01 06:34:45.785  6659  6667 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+01-01 06:34:45.785  6659  6667 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+01-01 06:34:45.785  6659  6667 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+01-01 06:34:45.785  6659  6667 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+01-01 06:34:45.785  6659  6667 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+01-01 06:34:45.932  6671  6671 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@cc01122
+01-01 06:34:45.969   527  2005 W InputManager-JNI: Input channel object 'd066c4 com.adriy.notesbyadriy/com.aidriy.app.MainActivity (client)' was disposed without first being removed with the input manager!
+01-01 06:34:46.057   839   923 D EGL_emulation: app_time_stats: avg=308.68ms min=18.49ms max=880.44ms count=3
+01-01 06:34:46.059   527  2276 I ImeTracker: com.adriy.notesbyadriy:7d46ff11: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-01 06:34:46.059   527  2276 I ImeTracker: com.adriy.notesbyadriy:7d46ff11: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 06:34:46.060  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+01-01 06:34:46.069  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+01-01 06:34:46.069  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.adriy.notesbyadriy fieldId=0 fieldName=null extras=null}, false)
+01-01 06:34:46.070  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+01-01 06:34:46.070  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+01-01 06:34:46.187  6671  6705 D EGL_emulation: app_time_stats: avg=239.17ms min=54.20ms max=798.70ms count=5
+01-01 06:34:46.284  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+01-01 06:34:46.285  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+01-01 06:34:46.285  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x8001(Normal) imeOptions=0x2000003 privateImeOptions=null actionName=SEARCH actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=com.adriy.notesbyadriy fieldId=-1 fieldName=null extras=Bundle[mParcelledData.dataSize=404]}, false)
+01-01 06:34:46.286  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+01-01 06:34:46.286  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+01-01 06:34:46.287  6671  6671 I ImeTracker: com.adriy.notesbyadriy:b0d6471: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT_BY_INSETS_API
+01-01 06:34:46.288  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x8001(Normal) imeOptions=0x2000003 privateImeOptions=null actionName=SEARCH actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=com.adriy.notesbyadriy fieldId=-1 fieldName=null extras=Bundle[mParcelledData.dataSize=404]}, true)
+01-01 06:34:46.288  6671  6671 D InsetsController: show(ime(), fromIme=false)
+01-01 06:34:46.288  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+01-01 06:34:46.289  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+01-01 06:34:46.289  1563  1563 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+01-01 06:34:46.290  6671  6671 D InputMethodManager: showSoftInput() view=androidx.compose.ui.platform.AndroidComposeView{87cba2b VFED..... .F....ID 0,0-1080,2400 aid=1073741828} flags=0 reason=SHOW_SOFT_INPUT_BY_INSETS_API
+01-01 06:34:46.292  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onStartInputView():1995 onStartInputView(EditorInfo{inputType=0x8001(Normal) imeOptions=0x2000003 privateImeOptions=null actionName=SEARCH actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=com.adriy.notesbyadriy fieldId=-1 fieldName=null extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=9, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}]}, false)
+01-01 06:34:46.292  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+01-01 06:34:46.293  1563  1627 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+01-01 06:34:46.300  1563  1563 W ModuleManager: ModuleManager.loadModule():450 Module erj is not available
+01-01 06:34:46.415  6671  6671 I ImeTracker: com.adriy.notesbyadriy:a2693d1d: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+01-01 06:34:46.416  6671  6671 D InputMethodManager: showSoftInput() view=androidx.compose.ui.platform.AndroidComposeView{87cba2b VFED..... .F....ID 0,0-1080,2400 aid=1073741828} flags=0 reason=SHOW_SOFT_INPUT
+01-01 06:34:46.423  1563  1563 W InputConnectionWrapper: InputConnectionWrapper.recordDuration():1451 IPC IC_GET_SURROUNDING_TEXT took 122 ms
+01-01 06:34:46.424  1563  1563 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():189 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+01-01 06:34:46.424  1563  1563 I AndroidIME: AbstractIme.onActivate():86 LatinIme.onActivate() : EditorInfo = inputType=0x8001(Normal) imeOptions=0x2000003 privateImeOptions=null actionName=SEARCH actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=com.adriy.notesbyadriy fieldId=-1 fieldName=null extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=9, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}], IncognitoMode = false, DeviceLocked = false
+01-01 06:34:46.425  1563  1563 I Delight5Facilitator: Delight5Facilitator.initializeForIme():777 initializeForIme() : Locale = [en_US], layout = qwerty
+01-01 06:34:46.426  1563  1563 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():55 cancelShutdown()
+01-01 06:34:46.426  1563  1563 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():67 syncLanguagePacks()
+01-01 06:34:46.427  1563  1563 I LatinIme: LatinIme.updateEnableInlineSuggestionsOnDecoderSideFlags():1003 inline flag updated to:false
+01-01 06:34:46.428  1563  6293 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():205 maybeScheduleAutoPackDownloadForFallback()
+01-01 06:34:46.428  1563  6293 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():195 maybeScheduleAutoPackDownload() for language tag en-US
+01-01 06:34:46.432  1563  1563 I KeyboardWrapper: KeyboardWrapper.consumeEvent():275 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+01-01 06:34:46.437  1563  1563 I KeyboardViewUtil: KeyboardViewUtil.calculateMaxKeyboardBodyHeight():40 leave 354 height for app when screen height:2274, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1804
+01-01 06:34:46.438  1563  1563 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+01-01 06:34:46.439  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = HEADER, shownType = SHOW_OPTIONAL
+01-01 06:34:46.439  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = true
+01-01 06:34:46.440  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = BODY, shownType = SHOW_MANDATORY
+01-01 06:34:46.441  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = true
+01-01 06:34:46.444  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = FLOATING_CANDIDATES, shownType = HIDE
+01-01 06:34:46.444  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = false
+01-01 06:34:46.452  1563  1563 I KeyboardViewUtil: KeyboardViewUtil.calculateMaxKeyboardBodyHeight():40 leave 354 height for app when screen height:2274, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1804
+01-01 06:34:46.452  1563  1563 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+01-01 06:34:46.467  1563  1563 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+01-01 06:34:46.467  1563  1563 I KeyboardModeManager: KeyboardModeManager.setInputView():364 setInputView() : supportsOneHandedMode=true
+01-01 06:34:46.467  1563  1563 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+01-01 06:34:46.468  1563  1563 I AndroidIME: KeyboardViewManager.updateKeyboardBodyViewHolderPaddingBottom():604 Set finalPaddingBottom = 0 while keyboardBottomGapFromScreen = 0; navigationHeight = 126
+01-01 06:34:46.468  1563  1563 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+01-01 06:34:46.469  1563  1563 I AndroidIME: KeyboardViewManager.updateKeyboardBodyViewHolderPaddingBottom():604 Set finalPaddingBottom = 0 while keyboardBottomGapFromScreen = 0; navigationHeight = 126
+01-01 06:34:46.469  1563  1563 I KeyboardModeManager: KeyboardModeManager.setInputView():356 setInputView() : entry=hwn{languageTag=en-US, variant=qwerty, hasLocalizedResources=true, conditionCacheKey=_device=phone_device_size=default_enable_adaptive_text_editing=true_enable_inline_suggestions_on_client_side=false_enable_large_tablet_batch_1=false_enable_large_tablet_batch_2=false_enable_more_candidates_view_for_multilingual=false_enable_nav_redesign=false_enable_number_row=false_enable_preemptive_decode=true_enable_secondary_symbols=false_expressions=normal_four_or_more_letter_rows=false_keyboard_mode=normal_language=en-US_orientation=portrait_physical_keyboard=qwerty_show_secondary_digits=true_show_suggestions=true_split_with_duplicate_keys=true_variant=qwerty, imeDef.stringId=ime_english_united_states, imeDef.className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, imeDef.languageTag=en-US}
+01-01 06:34:46.471  1563  1563 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomatically():383 No private IME option set to start voice input.
+01-01 06:34:46.474  5714  5714 D BoundBrokerSvc: onBind: Intent { act=com.google.firebase.dynamiclinks.service.START pkg=com.google.android.gms }
+01-01 06:34:46.474  5714  5714 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.firebase.dynamiclinks.service.START pkg=com.google.android.gms }
+01-01 06:34:46.563  1563  1563 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+01-01 06:34:46.570  1563  2805 I Delight5Decoder: Delight5DecoderWrapper.setKeyboardLayout():457 setKeyboardLayout()
+01-01 06:34:46.573  6671  6671 D InsetsController: show(ime(), fromIme=true)
+01-01 06:34:46.583  6671  6671 D InsetsController: show(ime(), fromIme=true)
+01-01 06:34:46.583  6671  6671 I ImeTracker: com.adriy.notesbyadriy:a2693d1d: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+01-01 06:34:46.599  5714  5714 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+01-01 06:34:46.599  5714  5714 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+01-01 06:34:46.601  5714  5714 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+01-01 06:34:46.603  5714  5714 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+01-01 06:34:46.603  5714  5714 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+01-01 06:34:46.606  5714  5714 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+01-01 06:34:46.614  6671  6671 I ImeTracker: com.adriy.notesbyadriy:b0d6471: onShown
+01-01 06:34:46.778  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = HEADER, shownType = SHOW_MANDATORY_WITH_ANIMATION
+01-01 06:34:46.778  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = true
+01-01 06:34:46.795  1563  1563 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():159 Tooltip with id spell_check_add_to_dictionary not found in tooltipManager.
+01-01 06:34:47.891  1563  1563 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():159 Tooltip with id spell_check_add_to_dictionary not found in tooltipManager.
+01-01 06:34:48.145  6671  6705 D EGL_emulation: app_time_stats: avg=321.35ms min=46.15ms max=1034.46ms count=6
+01-01 06:34:48.189  6671  6671 I ImeTracker: com.adriy.notesbyadriy:8ecf2653: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+01-01 06:34:48.190  6671  6671 I ImeTracker: com.adriy.notesbyadriy:b197c962: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+01-01 06:34:48.195  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onFinishInputView():2241
+01-01 06:34:48.196  1563  1563 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():159 Tooltip with id spell_check_add_to_dictionary not found in tooltipManager.
+01-01 06:34:48.196  1563  1563 I InputBundle: InputBundle.consumeEvent():923 Skip consuming an event as keyboard status is 0
+01-01 06:34:48.197  1563  1563 I KeyboardWrapper: KeyboardWrapper.consumeEvent():275 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+01-01 06:34:48.198  1563  1563 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():77 shutdown()
+01-01 06:34:48.198  1563  1563 I AndroidIME: AbstractIme.onDeactivate():207 LatinIme.onDeactivate()
+01-01 06:34:48.200  1563  1627 W ModuleManager: ModuleManager.loadModule():450 Module jjj is not available
+01-01 06:34:48.202  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.adriy.notesbyadriy fieldId=0 fieldName=null extras=null}, true)
+01-01 06:34:48.202  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+01-01 06:34:48.203  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+01-01 06:34:48.203  1563  1563 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+01-01 06:34:48.242  1563  1676 D EGL_emulation: app_time_stats: avg=420.78ms min=104.63ms max=890.39ms count=4
+01-01 06:34:48.395  6671  6671 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=ImeCallback=ImeOnBackInvokedCallback@7693812 Callback=android.window.IOnBackInvokedCallback$Stub$Proxy@9a3ab0e
+01-01 06:34:48.398  6671  6671 I ImeTracker: com.adriy.notesbyadriy:b197c962: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+01-01 06:34:48.401  6671  6671 I ImeTracker: com.adriy.notesbyadriy:338b17fe: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+01-01 06:34:48.401   527  2005 I ImeTracker: com.adriy.notesbyadriy:338b17fe: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 06:34:48.402  6671  6671 I ImeTracker: com.adriy.notesbyadriy:8ecf2653: onHidden
+01-01 06:34:48.899   839   839 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+01-01 06:34:49.640  6659  6667 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+01-01 06:34:49.640  6659  6667 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+01-01 06:34:49.640  6659  6667 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+01-01 06:34:49.640  6659  6667 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+01-01 06:34:49.640  6659  6667 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+01-01 06:34:49.640  6659  6667 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+01-01 06:34:49.640  6659  6667 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+01-01 06:34:49.640  6659  6667 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+01-01 06:34:49.640  6659  6667 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+01-01 06:34:49.640  6659  6667 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+01-01 06:34:49.705  6671  6680 W System  : A resource failed to call release.
+01-01 06:34:49.813  6671  6705 D EGL_emulation: app_time_stats: avg=276.43ms min=36.80ms max=1146.23ms count=6
+01-01 06:34:51.793  6671  6705 D EGL_emulation: app_time_stats: avg=244.93ms min=27.95ms max=1203.24ms count=8
+01-01 06:34:53.384  6659  6667 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+01-01 06:34:53.384  6659  6667 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+01-01 06:34:53.384  6659  6667 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+01-01 06:34:53.384  6659  6667 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+01-01 06:34:53.384  6659  6667 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+01-01 06:34:53.384  6659  6667 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+01-01 06:34:53.384  6659  6667 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+01-01 06:34:53.384  6659  6667 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+01-01 06:34:53.384  6659  6667 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+01-01 06:34:53.384  6659  6667 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+01-01 06:34:53.523  6671  6705 D EGL_emulation: app_time_stats: avg=212.05ms min=19.47ms max=946.38ms count=8
+01-01 06:34:53.743  6671  6671 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+01-01 06:34:53.743  6671  6671 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+01-01 06:34:53.821  6671  6671 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+01-01 06:34:53.821  6671  6671 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+01-01 06:34:54.140   527  2005 I ImeTracker: com.adriy.notesbyadriy:7fedc0b9: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-01 06:34:54.140   527  2005 I ImeTracker: com.adriy.notesbyadriy:7fedc0b9: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 06:34:54.163  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+01-01 06:34:54.164  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+01-01 06:34:54.164  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.adriy.notesbyadriy fieldId=0 fieldName=null extras=null}, false)
+01-01 06:34:54.164  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+01-01 06:34:54.164  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+01-01 06:34:55.159  6671  6671 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@3a10260
+01-01 06:34:55.172   527   824 W InputManager-JNI: Input channel object '9f848f com.adriy.notesbyadriy/com.aidriy.app.MainActivity (client)' was disposed without first being removed with the input manager!
+01-01 06:34:55.224   527   824 I ImeTracker: com.adriy.notesbyadriy:f14256e5: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-01 06:34:55.224   527   824 I ImeTracker: com.adriy.notesbyadriy:f14256e5: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 06:34:55.225  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+01-01 06:34:55.225  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+01-01 06:34:55.225  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.adriy.notesbyadriy fieldId=0 fieldName=null extras=null}, false)
+01-01 06:34:55.226  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+01-01 06:34:55.226  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+01-01 06:34:55.274  6671  6705 D EGL_emulation: app_time_stats: avg=190.37ms min=24.82ms max=980.74ms count=9
+01-01 06:34:55.588  6671  6671 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+01-01 06:34:55.588  6671  6671 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+01-01 06:34:55.715   527   824 I ImeTracker: com.adriy.notesbyadriy:a123c66e: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-01 06:34:55.715   527   824 I ImeTracker: com.adriy.notesbyadriy:a123c66e: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 06:34:55.725   839   923 D EGL_emulation: app_time_stats: avg=9645.98ms min=9645.98ms max=9645.98ms count=1
+01-01 06:34:55.726  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+01-01 06:34:55.727  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+01-01 06:34:55.728  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.adriy.notesbyadriy fieldId=0 fieldName=null extras=null}, false)
+01-01 06:34:55.728  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+01-01 06:34:55.728  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+01-01 06:34:55.897   839   923 D EGL_emulation: app_time_stats: avg=5255.02ms min=842.95ms max=9667.08ms count=2
+01-01 06:34:56.828  6671  6671 I ViewInteraction: Performing 'send keyCode: 4, metaState: 0 key event' action on view view.getRootView() to equal view
+01-01 06:34:56.836  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onKeyDown():2444 Received KEYCODE_BACK. isAllViewsInvisible=false
+01-01 06:34:56.883  6671  6671 E FrameTracker: force finish cuj, time out: J<IME_INSETS_ANIMATION::0@1@com.adriy.notesbyadriy>
+01-01 06:34:56.993  6671  6671 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@d222c15
+01-01 06:34:56.999   527   824 W InputManager-JNI: Input channel object '157454e com.adriy.notesbyadriy/com.aidriy.app.MainActivity (client)' was disposed without first being removed with the input manager!
+01-01 06:34:57.035   839   923 D EGL_emulation: app_time_stats: avg=627.01ms min=11.25ms max=1242.77ms count=2
+01-01 06:34:57.038   527   598 I ImeTracker: com.adriy.notesbyadriy:f4fa91cd: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-01 06:34:57.038   527   598 I ImeTracker: com.adriy.notesbyadriy:f4fa91cd: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 06:34:57.039  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+01-01 06:34:57.049  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+01-01 06:34:57.050  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.adriy.notesbyadriy fieldId=0 fieldName=null extras=null}, false)
+01-01 06:34:57.050  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+01-01 06:34:57.050  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+01-01 06:34:57.075   839   923 D EGL_emulation: app_time_stats: avg=1177.32ms min=1177.32ms max=1177.32ms count=1
+01-01 06:34:57.106  6671  6671 I KeyEventActionBase: Back was pressed but there was no Activity stage transition in 150ms. Pressing back may trigger an activity stage transition if the activity is finished as a result. However, the activity may handle the back behavior in any number of other ways internally as well, such as popping the fragment back stack, dismissing a dialog, otherwise manually transacting fragments, etc.
+01-01 06:34:57.125  6671  6705 D EGL_emulation: app_time_stats: avg=229.46ms min=38.44ms max=1361.11ms count=8
+01-01 06:34:57.605  6671  6671 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+01-01 06:34:57.605  6671  6671 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+01-01 06:34:57.740   527   598 I ImeTracker: com.adriy.notesbyadriy:9d5a4885: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-01 06:34:57.740   527   598 I ImeTracker: com.adriy.notesbyadriy:9d5a4885: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 06:34:57.741  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+01-01 06:34:57.742  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+01-01 06:34:57.745  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.adriy.notesbyadriy fieldId=0 fieldName=null extras=null}, false)
+01-01 06:34:57.746  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+01-01 06:34:57.749  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+01-01 06:34:58.211  1563  1627 I ProtoXDBBufferWrapper: ProtoXDBBufferWrapper.flushToStorage():153 Flushed 6 data item(s) to storage.
+01-01 06:34:58.311  6671  6671 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@28aa04f
+01-01 06:34:58.314   527   824 W InputManager-JNI: Input channel object 'a8a59c8 Pop-Up Window (client)' was disposed without first being removed with the input manager!
+01-01 06:34:58.421   527   824 I ImeTracker: com.adriy.notesbyadriy:841cc9c8: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-01 06:34:58.421   527   824 I ImeTracker: com.adriy.notesbyadriy:841cc9c8: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 06:34:58.422  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+01-01 06:34:58.424  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+01-01 06:34:58.424  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.adriy.notesbyadriy fieldId=0 fieldName=null extras=null}, false)
+01-01 06:34:58.425  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+01-01 06:34:58.425  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+01-01 06:34:58.466  6671  6705 D EGL_emulation: app_time_stats: avg=220.23ms min=47.12ms max=508.47ms count=6
+01-01 06:34:58.716  6671  6671 E FrameTracker: force finish cuj, time out: J<IME_INSETS_ANIMATION::1@1@com.adriy.notesbyadriy>
+01-01 06:34:58.899   839   839 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+01-01 06:34:59.339  6659  6667 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+01-01 06:34:59.339  6659  6667 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+01-01 06:34:59.339  6659  6667 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+01-01 06:34:59.339  6659  6667 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+01-01 06:34:59.339  6659  6667 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+01-01 06:34:59.339  6659  6667 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+01-01 06:34:59.339  6659  6667 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+01-01 06:34:59.339  6659  6667 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+01-01 06:34:59.339  6659  6667 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+01-01 06:34:59.339  6659  6667 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+01-01 06:34:59.524  6671  6705 D EGL_emulation: app_time_stats: avg=528.31ms min=43.53ms max=1013.08ms count=2
+01-01 06:34:59.528  6671  6671 I ViewInteraction: Performing 'send keyCode: 4, metaState: 0 key event' action on view view.getRootView() to equal view
+01-01 06:34:59.544  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onKeyDown():2444 Received KEYCODE_BACK. isAllViewsInvisible=false
+01-01 06:34:59.978  6671  6671 I KeyEventActionBase: Back was pressed but there was no Activity stage transition in 150ms. Pressing back may trigger an activity stage transition if the activity is finished as a result. However, the activity may handle the back behavior in any number of other ways internally as well, such as popping the fragment back stack, dismissing a dialog, otherwise manually transacting fragments, etc.
+01-01 06:35:00.032  1647  2067 I AiAiEcho: Predicting[0]:
+01-01 06:35:00.033  1647  2067 I AiAiEcho: EchoTargets:
+01-01 06:35:00.033  1647  2067 I AiAiEcho: Filtered by AiAi flag check:
+01-01 06:35:00.033  1647  2067 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+01-01 06:35:00.034  1647  2067 I AiAiEcho: Predicting[0]:
+01-01 06:35:00.034  1647  2067 I AiAiEcho: EchoTargets:
+01-01 06:35:00.034  1647  2067 I AiAiEcho: Filtered by AiAi flag check:
+01-01 06:35:00.034  1647  2067 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:
+01-01 06:35:00.035  1647  2067 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+01-01 06:35:00.036  1647  2067 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+01-01 06:35:00.038   839   923 D EGL_emulation: app_time_stats: avg=1500.49ms min=12.64ms max=2988.34ms count=2
+01-01 06:35:00.043   839   839 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+01-01 06:35:00.043   839   839 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+01-01 06:35:00.662  6671  6705 D EGL_emulation: app_time_stats: avg=379.11ms min=221.04ms max=471.91ms count=3
+01-01 06:35:01.628  5714  5714 D BoundBrokerSvc: onUnbind: Intent { act=com.google.firebase.dynamiclinks.service.START pkg=com.google.android.gms }
+01-01 06:35:02.219  6671  6671 I ViewInteraction: Performing 'send keyCode: 4, metaState: 0 key event' action on view view.getRootView() to equal view
+01-01 06:35:02.228  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onKeyDown():2444 Received KEYCODE_BACK. isAllViewsInvisible=false
+01-01 06:35:02.617  6671  6705 D EGL_emulation: app_time_stats: avg=319.79ms min=35.27ms max=1564.49ms count=6
+01-01 06:35:02.620  6671  6671 I KeyEventActionBase: Back was pressed but there was no Activity stage transition in 150ms. Pressing back may trigger an activity stage transition if the activity is finished as a result. However, the activity may handle the back behavior in any number of other ways internally as well, such as popping the fragment back stack, dismissing a dialog, otherwise manually transacting fragments, etc.
+01-01 06:35:04.424  6659  6667 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+01-01 06:35:04.424  6659  6667 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+01-01 06:35:04.424  6659  6667 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+01-01 06:35:04.424  6659  6667 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+01-01 06:35:04.424  6659  6667 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+01-01 06:35:04.424  6659  6667 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+01-01 06:35:04.424  6659  6667 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+01-01 06:35:04.424  6659  6667 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+01-01 06:35:04.424  6659  6667 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+01-01 06:35:04.424  6659  6667 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+01-01 06:35:04.565  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+01-01 06:35:04.566  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+01-01 06:35:04.566  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x8021(EmailAddress) imeOptions=0x2000005 privateImeOptions=null actionName=NEXT actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=com.adriy.notesbyadriy fieldId=-1 fieldName=null extras=Bundle[mParcelledData.dataSize=404]}, false)
+01-01 06:35:04.566  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+01-01 06:35:04.567  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+01-01 06:35:04.568  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x8021(EmailAddress) imeOptions=0x2000005 privateImeOptions=null actionName=NEXT actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=com.adriy.notesbyadriy fieldId=-1 fieldName=null extras=Bundle[mParcelledData.dataSize=404]}, true)
+01-01 06:35:04.568  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+01-01 06:35:04.569  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+01-01 06:35:04.569  1563  1563 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+01-01 06:35:04.570  6671  6671 I ImeTracker: com.adriy.notesbyadriy:9991e888: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT_BY_INSETS_API
+01-01 06:35:04.570  6671  6671 D InsetsController: show(ime(), fromIme=false)
+01-01 06:35:04.571  6671  6671 D InputMethodManager: showSoftInput() view=androidx.compose.ui.platform.AndroidComposeView{87cba2b VFED..... .F....ID 0,0-1080,2400 aid=1073741828} flags=0 reason=SHOW_SOFT_INPUT_BY_INSETS_API
+01-01 06:35:04.573  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onStartInputView():1995 onStartInputView(EditorInfo{inputType=0x8021(EmailAddress) imeOptions=0x2000005 privateImeOptions=null actionName=NEXT actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=com.adriy.notesbyadriy fieldId=-1 fieldName=null extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=9, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}]}, false)
+01-01 06:35:04.573  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+01-01 06:35:04.573  1563  1563 W ModuleManager: ModuleManager.loadModule():450 Module erj is not available
+01-01 06:35:04.578  1563  1627 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+01-01 06:35:04.599  6671  6705 D EGL_emulation: app_time_stats: avg=245.98ms min=40.34ms max=1003.14ms count=8
+01-01 06:35:04.698  1563  1563 W InputConnectionWrapper: InputConnectionWrapper.recordDuration():1451 IPC IC_GET_SURROUNDING_TEXT took 125 ms
+01-01 06:35:04.699  1563  1563 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():189 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+01-01 06:35:04.699  1563  1563 I AndroidIME: AbstractIme.onActivate():86 LatinIme.onActivate() : EditorInfo = inputType=0x8021(EmailAddress) imeOptions=0x2000005 privateImeOptions=null actionName=NEXT actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=com.adriy.notesbyadriy fieldId=-1 fieldName=null extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=9, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}], IncognitoMode = false, DeviceLocked = false
+01-01 06:35:04.700  1563  1563 I Delight5Facilitator: Delight5Facilitator.initializeForIme():777 initializeForIme() : Locale = [en_US], layout = qwerty
+01-01 06:35:04.700  1563  1563 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():55 cancelShutdown()
+01-01 06:35:04.700  1563  1563 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():67 syncLanguagePacks()
+01-01 06:35:04.701  1563  1563 I LatinIme: LatinIme.updateEnableInlineSuggestionsOnDecoderSideFlags():1003 inline flag updated to:false
+01-01 06:35:04.704  1563  6293 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():205 maybeScheduleAutoPackDownloadForFallback()
+01-01 06:35:04.704  1563  6293 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():195 maybeScheduleAutoPackDownload() for language tag en-US
+01-01 06:35:04.705  1563  1563 I KeyboardWrapper: KeyboardWrapper.consumeEvent():275 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+01-01 06:35:04.705  6671  6671 I ImeTracker: com.adriy.notesbyadriy:6d194989: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+01-01 06:35:04.705  6671  6671 D InputMethodManager: showSoftInput() view=androidx.compose.ui.platform.AndroidComposeView{87cba2b VFED..... .F....ID 0,0-1080,2400 aid=1073741828} flags=0 reason=SHOW_SOFT_INPUT
+01-01 06:35:04.708  1563  1563 I KeyboardViewUtil: KeyboardViewUtil.calculateMaxKeyboardBodyHeight():40 leave 354 height for app when screen height:2274, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1804
+01-01 06:35:04.708  1563  1563 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+01-01 06:35:04.709  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = HEADER, shownType = SHOW_OPTIONAL
+01-01 06:35:04.712  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = true
+01-01 06:35:04.712  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = BODY, shownType = SHOW_MANDATORY
+01-01 06:35:04.712  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = true
+01-01 06:35:04.712  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = FLOATING_CANDIDATES, shownType = HIDE
+01-01 06:35:04.712  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = false
+01-01 06:35:04.713  1563  1563 I KeyboardViewUtil: KeyboardViewUtil.calculateMaxKeyboardBodyHeight():40 leave 354 height for app when screen height:2274, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1804
+01-01 06:35:04.713  1563  1563 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+01-01 06:35:04.715  1563  1563 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+01-01 06:35:04.716  1563  1563 I KeyboardModeManager: KeyboardModeManager.setInputView():364 setInputView() : supportsOneHandedMode=true
+01-01 06:35:04.716  1563  1563 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+01-01 06:35:04.716  1563  1563 I AndroidIME: KeyboardViewManager.updateKeyboardBodyViewHolderPaddingBottom():604 Set finalPaddingBottom = 0 while keyboardBottomGapFromScreen = 0; navigationHeight = 126
+01-01 06:35:04.716  1563  1563 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+01-01 06:35:04.717  1563  1563 I AndroidIME: KeyboardViewManager.updateKeyboardBodyViewHolderPaddingBottom():604 Set finalPaddingBottom = 0 while keyboardBottomGapFromScreen = 0; navigationHeight = 126
+01-01 06:35:04.717  1563  1563 I KeyboardModeManager: KeyboardModeManager.setInputView():356 setInputView() : entry=hwn{languageTag=en-US, variant=qwerty, hasLocalizedResources=true, conditionCacheKey=_device=phone_device_size=default_enable_adaptive_text_editing=true_enable_inline_suggestions_on_client_side=false_enable_large_tablet_batch_1=false_enable_large_tablet_batch_2=false_enable_more_candidates_view_for_multilingual=false_enable_nav_redesign=false_enable_number_row=false_enable_preemptive_decode=true_enable_secondary_symbols=false_expressions=normal_four_or_more_letter_rows=false_keyboard_mode=normal_language=en-US_orientation=portrait_physical_keyboard=qwerty_show_secondary_digits=true_show_suggestions=true_split_with_duplicate_keys=true_variant=qwerty, imeDef.stringId=ime_english_united_states, imeDef.className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, imeDef.languageTag=en-US}
+01-01 06:35:04.718  1563  1563 I CurrentMicStatusHolder: CurrentMicStatusHolder.onStartInputView():79 Current Mic status = {MicIconHidden-EmailInputType,}
+01-01 06:35:04.718  1563  1563 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomatically():383 No private IME option set to start voice input.
+01-01 06:35:04.805  1563  1563 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+01-01 06:35:04.808  1563  2805 I Delight5Decoder: Delight5DecoderWrapper.setKeyboardLayout():457 setKeyboardLayout()
+01-01 06:35:04.876  5714  5714 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+01-01 06:35:04.876  5714  5714 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+01-01 06:35:04.881  5714  5714 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+01-01 06:35:04.882  5714  5714 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+01-01 06:35:04.884  5714  5714 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+01-01 06:35:04.885  5714  5714 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+01-01 06:35:04.890  6671  6671 D InsetsController: show(ime(), fromIme=true)
+01-01 06:35:04.898  6671  6671 D InsetsController: show(ime(), fromIme=true)
+01-01 06:35:04.899  6671  6671 I ImeTracker: com.adriy.notesbyadriy:6d194989: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+01-01 06:35:04.956  6671  6671 I ImeTracker: com.adriy.notesbyadriy:9991e888: onShown
+01-01 06:35:05.101  1563  1563 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():159 Tooltip with id spell_check_add_to_dictionary not found in tooltipManager.
+01-01 06:35:05.149   527   598 I ImeTracker: com.adriy.notesbyadriy:37fa752d: onRequestShow at ORIGIN_SERVER_START_INPUT reason ATTACH_NEW_INPUT
+01-01 06:35:05.152  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x8081(Password) imeOptions=0x2000006 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=com.adriy.notesbyadriy fieldId=-1 fieldName=null extras=Bundle[mParcelledData.dataSize=404]}, true)
+01-01 06:35:05.152  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+01-01 06:35:05.153  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+01-01 06:35:05.153  1563  1563 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+01-01 06:35:05.154  1563  1563 W SessionManager: SessionManager.endSession():96 Child session [INPUT_VIEW_SESSION] is not ended while ending session [{INPUT_SESSION=1798785304569, TRAINING_CACHE_SESSION=1798785304699, IME_SESSION=1798785304699, INPUT_VIEW_SESSION=1798785304573}], ending it now.
+01-01 06:35:05.154  1563  1563 W SessionManager: SessionManager.endSession():96 Child session [IME_SESSION] is not ended while ending session [{INPUT_SESSION=1798785304569, TRAINING_CACHE_SESSION=1798785304699, IME_SESSION=1798785304699, INPUT_VIEW_SESSION=1798785304573}], ending it now.
+01-01 06:35:05.161  1563  1563 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():159 Tooltip with id spell_check_add_to_dictionary not found in tooltipManager.
+01-01 06:35:05.161  6671  6671 I ImeTracker: com.adriy.notesbyadriy:d83fb5f9: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT_BY_INSETS_API
+01-01 06:35:05.161  6671  6671 D InsetsController: show(ime(), fromIme=false)
+01-01 06:35:05.162  6671  6671 I ImeTracker: com.adriy.notesbyadriy:d83fb5f9: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+01-01 06:35:05.163  1563  1563 I KeyboardWrapper: KeyboardWrapper.consumeEvent():275 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+01-01 06:35:05.163  1563  1563 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():77 shutdown()
+01-01 06:35:05.164  1563  1563 I AndroidIME: AbstractIme.onDeactivate():207 LatinIme.onDeactivate()
+01-01 06:35:05.165  1563  1563 W SessionManager: SessionManager.endSession():88 Try to end a not begun session [IME_SESSION].
+01-01 06:35:05.165  1563  1563 E SessionManager: SessionManager.beginSession():60 Try to begin a session [IME_SESSION] whose parent [INPUT_VIEW_SESSION] hasn't begun.
+01-01 06:35:05.165  1563  1563 I AndroidIME: AbstractIme.onActivate():86 PasswordIme.onActivate() : EditorInfo = inputType=0x8081(Password) imeOptions=0x2000006 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=com.adriy.notesbyadriy fieldId=-1 fieldName=null extras=Bundle[mParcelledData.dataSize=404], IncognitoMode = false, DeviceLocked = false
+01-01 06:35:05.169  1563  1563 I KeyboardViewHelper: KeyboardViewHelper.getView():170 Get view with height ratio:1.000000
+01-01 06:35:05.175  1563  1563 I KeyboardViewUtil: KeyboardViewUtil.calculateMaxKeyboardBodyHeight():40 leave 354 height for app when screen height:2274, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1804
+01-01 06:35:05.176  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = HEADER, shownType = SHOW_MANDATORY
+01-01 06:35:05.177  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = true
+01-01 06:35:05.177  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = BODY, shownType = SHOW_MANDATORY
+01-01 06:35:05.177  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = true
+01-01 06:35:05.177  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = FLOATING_CANDIDATES, shownType = HIDE
+01-01 06:35:05.177  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = false
+01-01 06:35:05.178  1563  1563 I KeyboardViewUtil: KeyboardViewUtil.calculateMaxKeyboardBodyHeight():40 leave 354 height for app when screen height:2274, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1804
+01-01 06:35:05.179  1563  1563 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+01-01 06:35:05.179  1563  1563 I HardKeyTracker: HardKeyTracker.unregisterKeySequence():88 Unregister key sequence hox{callback=bxi@3489571, lastModifier=0, keyCodes=[57, 57], actions=[1, 0]}
+01-01 06:35:05.179  1563  1563 I HardKeyTracker: HardKeyTracker.unregisterKeySequence():88 Unregister key sequence hox{callback=bxi@3489571, lastModifier=0, keyCodes=[58, 58], actions=[1, 0]}
+01-01 06:35:05.180  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onStartInputView():1995 onStartInputView(EditorInfo{inputType=0x8081(Password) imeOptions=0x2000006 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=com.adriy.notesbyadriy fieldId=-1 fieldName=null extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=9, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=false, android.support.text.emoji.emojiCompat_replaceAll=false}]}, true)
+01-01 06:35:05.180  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+01-01 06:35:05.181  1563  1563 W ModuleManager: ModuleManager.loadModule():450 Module erj is not available
+01-01 06:35:05.185  1563  1627 W ModuleManager: ModuleManager.loadModule():450 Module jjj is not available
+01-01 06:35:05.229  1563  1627 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+01-01 06:35:05.361  6671  6671 I ImeTracker: com.adriy.notesbyadriy:818742ad: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+01-01 06:35:05.362  6671  6671 D InputMethodManager: showSoftInput() view=androidx.compose.ui.platform.AndroidComposeView{87cba2b VFED..... .F....ID 0,0-1080,2400 aid=1073741828} flags=0 reason=SHOW_SOFT_INPUT
+01-01 06:35:05.378  1563  1563 W InputConnectionWrapper: InputConnectionWrapper.recordDuration():1451 IPC IC_GET_SURROUNDING_TEXT took 197 ms
+01-01 06:35:05.379  1563  1563 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():189 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+01-01 06:35:05.379  1563  1563 I AndroidIME: AbstractIme.onDeactivate():207 PasswordIme.onDeactivate()
+01-01 06:35:05.380  1563  1563 I AndroidIME: AbstractIme.onActivate():86 PasswordIme.onActivate() : EditorInfo = inputType=0x8081(Password) imeOptions=0x2000006 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=com.adriy.notesbyadriy fieldId=-1 fieldName=null extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=9, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=false, android.support.text.emoji.emojiCompat_replaceAll=false}], IncognitoMode = false, DeviceLocked = false
+01-01 06:35:05.381  1563  1563 I KeyboardViewUtil: KeyboardViewUtil.calculateMaxKeyboardBodyHeight():40 leave 354 height for app when screen height:2274, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1804
+01-01 06:35:05.382  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = HEADER, shownType = SHOW_MANDATORY
+01-01 06:35:05.382  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = true
+01-01 06:35:05.382  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = BODY, shownType = SHOW_MANDATORY
+01-01 06:35:05.383  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = true
+01-01 06:35:05.383  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = FLOATING_CANDIDATES, shownType = HIDE
+01-01 06:35:05.383  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = false
+01-01 06:35:05.383  1563  1563 I KeyboardViewUtil: KeyboardViewUtil.calculateMaxKeyboardBodyHeight():40 leave 354 height for app when screen height:2274, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1804
+01-01 06:35:05.384  1563  1563 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+01-01 06:35:05.384  1563  1563 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+01-01 06:35:05.384  1563  1563 I KeyboardModeManager: KeyboardModeManager.setInputView():364 setInputView() : supportsOneHandedMode=true
+01-01 06:35:05.384  1563  1563 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+01-01 06:35:05.384  1563  1563 I AndroidIME: KeyboardViewManager.updateKeyboardBodyViewHolderPaddingBottom():604 Set finalPaddingBottom = 0 while keyboardBottomGapFromScreen = 0; navigationHeight = 126
+01-01 06:35:05.385  1563  1563 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+01-01 06:35:05.385  1563  1563 I AndroidIME: KeyboardViewManager.updateKeyboardBodyViewHolderPaddingBottom():604 Set finalPaddingBottom = 0 while keyboardBottomGapFromScreen = 0; navigationHeight = 126
+01-01 06:35:05.386  1563  1563 I KeyboardModeManager: KeyboardModeManager.setInputView():356 setInputView() : entry=hwn{languageTag=en-US, variant=qwerty, hasLocalizedResources=true, conditionCacheKey=_device=phone_device_size=default_enable_adaptive_text_editing=true_enable_inline_suggestions_on_client_side=false_enable_large_tablet_batch_1=false_enable_large_tablet_batch_2=false_enable_more_candidates_view_for_multilingual=false_enable_nav_redesign=false_enable_number_row=false_enable_preemptive_decode=true_enable_secondary_symbols=false_expressions=normal_four_or_more_letter_rows=false_keyboard_mode=normal_language=en-US_orientation=portrait_physical_keyboard=qwerty_show_secondary_digits=true_show_suggestions=true_split_with_duplicate_keys=true_variant=qwerty, imeDef.stringId=ime_english_united_states, imeDef.className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, imeDef.languageTag=en-US}
+01-01 06:35:05.387  1563  1563 I CurrentMicStatusHolder: CurrentMicStatusHolder.onStartInputView():79 Current Mic status = {MicIconHidden-SettingOff,MicIconHidden-PasswordOrNumberOrDateInputType,}
+01-01 06:35:05.391  5714  5714 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+01-01 06:35:05.391  5714  5714 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+01-01 06:35:05.392  5714  5714 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+01-01 06:35:05.393  1563  1563 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomatically():383 No private IME option set to start voice input.
+01-01 06:35:05.396  6671  6671 D InsetsController: show(ime(), fromIme=true)
+01-01 06:35:05.396  6671  6671 I ImeTracker: com.adriy.notesbyadriy:37fa752d: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+01-01 06:35:05.455  5714  5714 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+01-01 06:35:05.455  5714  5714 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+01-01 06:35:05.456  5714  5714 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+01-01 06:35:05.529  6671  6671 D InsetsController: show(ime(), fromIme=true)
+01-01 06:35:05.530  6671  6671 I ImeTracker: com.adriy.notesbyadriy:818742ad: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+01-01 06:35:05.617  6671  6705 D EGL_emulation: app_time_stats: avg=112.40ms min=45.95ms max=264.99ms count=9
+01-01 06:35:06.352  6671  6680 W System  : A resource failed to call release.
+01-01 06:35:06.752  6671  6705 D EGL_emulation: app_time_stats: avg=124.20ms min=38.97ms max=578.05ms count=9
+01-01 06:35:07.190  6659  6667 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+01-01 06:35:07.190  6659  6667 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+01-01 06:35:07.190  6659  6667 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+01-01 06:35:07.190  6659  6667 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+01-01 06:35:07.190  6659  6667 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+01-01 06:35:07.190  6659  6667 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+01-01 06:35:07.190  6659  6667 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+01-01 06:35:07.190  6659  6667 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+01-01 06:35:07.190  6659  6667 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+01-01 06:35:07.190  6659  6667 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+01-01 06:35:07.329  6671  6671 I ViewInteraction: Performing 'send keyCode: 4, metaState: 0 key event' action on view view.getRootView() to equal view
+01-01 06:35:07.338  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onKeyDown():2444 Received KEYCODE_BACK. isAllViewsInvisible=false
+01-01 06:35:07.341   527  2276 I ImeTracker: com.adriy.notesbyadriy:229dcd17: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_SOFT_INPUT_BY_BACK_KEY
+01-01 06:35:07.342  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onFinishInputView():2241
+01-01 06:35:07.343  1563  1563 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():159 Tooltip with id spell_check_add_to_dictionary not found in tooltipManager.
+01-01 06:35:07.344  1563  1563 I AndroidIME: AbstractIme.onDeactivate():207 PasswordIme.onDeactivate()
+01-01 06:35:07.348  6671  6671 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=ImeCallback=ImeOnBackInvokedCallback@7693812 Callback=android.window.IOnBackInvokedCallback$Stub$Proxy@ed77190
+01-01 06:35:07.355  1563  1676 D EGL_emulation: app_time_stats: avg=843.61ms min=22.40ms max=1884.33ms count=3
+01-01 06:35:07.421  6671  6671 I ImeTracker: com.adriy.notesbyadriy:7147e7fa: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+01-01 06:35:07.422   527  2005 I ImeTracker: com.adriy.notesbyadriy:7147e7fa: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 06:35:07.422  6671  6671 I ImeTracker: com.adriy.notesbyadriy:229dcd17: onHidden
+01-01 06:35:07.597  6671  6671 I KeyEventActionBase: Back was pressed but there was no Activity stage transition in 150ms. Pressing back may trigger an activity stage transition if the activity is finished as a result. However, the activity may handle the back behavior in any number of other ways internally as well, such as popping the fragment back stack, dismissing a dialog, otherwise manually transacting fragments, etc.
+01-01 06:35:08.102  6671  6671 I ViewInteraction: Performing 'send keyCode: 4, metaState: 0 key event' action on view view.getRootView() to equal view
+01-01 06:35:08.111  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onKeyDown():2444 Received KEYCODE_BACK. isAllViewsInvisible=false
+01-01 06:35:08.391  6671  6671 I ImeTracker: com.adriy.notesbyadriy:4b4b1d5a: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+01-01 06:35:08.391  6671  6671 I ImeTracker: com.adriy.notesbyadriy:4b4b1d5a: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+01-01 06:35:08.393  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.adriy.notesbyadriy fieldId=0 fieldName=null extras=null}, true)
+01-01 06:35:08.393  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+01-01 06:35:08.394  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+01-01 06:35:08.394  1563  1563 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+01-01 06:35:08.395  1563  1563 I HardKeyTracker: HardKeyTracker.registerKeySequence():62 Register key sequence hox{callback=eac@cf39519, lastModifier=0, keyCodes=[57, 57], actions=[1, 0]}
+01-01 06:35:08.395  1563  1563 I HardKeyTracker: HardKeyTracker.registerKeySequence():62 Register key sequence hox{callback=eac@defee8c, lastModifier=0, keyCodes=[58, 58], actions=[1, 0]}
+01-01 06:35:08.430  6671  6671 I KeyEventActionBase: Back was pressed but there was no Activity stage transition in 150ms. Pressing back may trigger an activity stage transition if the activity is finished as a result. However, the activity may handle the back behavior in any number of other ways internally as well, such as popping the fragment back stack, dismissing a dialog, otherwise manually transacting fragments, etc.
+01-01 06:35:08.435  6671  6705 D EGL_emulation: app_time_stats: avg=560.73ms min=52.90ms max=970.50ms count=3
+01-01 06:35:08.899   839   839 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+01-01 06:35:09.791  6671  6705 D EGL_emulation: app_time_stats: avg=269.06ms min=38.93ms max=562.50ms count=5
+01-01 06:35:09.804  6671  6671 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+01-01 06:35:09.804  6671  6671 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+01-01 06:35:10.360  6659  6667 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+01-01 06:35:10.360  6659  6667 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+01-01 06:35:10.360  6659  6667 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+01-01 06:35:10.360  6659  6667 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+01-01 06:35:10.360  6659  6667 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+01-01 06:35:10.360  6659  6667 W System  : A resource was acquired at attached stack trace but never released. See java.io.Closeable for information on avoiding resource leaks.
+01-01 06:35:10.360  6659  6667 W System  : java.lang.Throwable: Explicit termination method 'HardwareBuffer.close' not called
+01-01 06:35:10.360  6659  6667 W System  : 	at dalvik.system.CloseGuard.openWithCallSite(CloseGuard.java:288)
+01-01 06:35:10.360  6659  6667 W System  : 	at dalvik.system.CloseGuard.open(CloseGuard.java:257)
+01-01 06:35:10.360  6659  6667 W System  : 	at android.hardware.HardwareBuffer.<init>(HardwareBuffer.java:266)
+01-01 06:35:10.511  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x28001(Normal) imeOptions=0x42000000 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=com.adriy.notesbyadriy fieldId=-1 fieldName=null extras=Bundle[mParcelledData.dataSize=404]}, true)
+01-01 06:35:10.512  6671  6671 I ImeTracker: com.adriy.notesbyadriy:d7dd29ba: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT_BY_INSETS_API
+01-01 06:35:10.512  6671  6671 D InsetsController: show(ime(), fromIme=false)
+01-01 06:35:10.513  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+01-01 06:35:10.513  6671  6671 D InputMethodManager: showSoftInput() view=androidx.compose.ui.platform.AndroidComposeView{87cba2b VFED..... .F....ID 0,0-1080,2400 aid=1073741828} flags=0 reason=SHOW_SOFT_INPUT_BY_INSETS_API
+01-01 06:35:10.514  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+01-01 06:35:10.515  1563  1563 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+01-01 06:35:10.520  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onStartInputView():1995 onStartInputView(EditorInfo{inputType=0x28001(Normal) imeOptions=0x42000000 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=com.adriy.notesbyadriy fieldId=-1 fieldName=null extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=9, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}]}, false)
+01-01 06:35:10.520  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+01-01 06:35:10.523  1563  1563 W ModuleManager: ModuleManager.loadModule():450 Module erj is not available
+01-01 06:35:10.524  1563  1627 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+01-01 06:35:10.610  6671  6671 I ImeTracker: com.adriy.notesbyadriy:140661b1: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+01-01 06:35:10.610  6671  6671 D InputMethodManager: showSoftInput() view=androidx.compose.ui.platform.AndroidComposeView{87cba2b VFED..... .F....ID 0,0-1080,2400 aid=1073741828} flags=0 reason=SHOW_SOFT_INPUT
+01-01 06:35:10.612  1563  1563 I KeyboardViewUtil: KeyboardViewUtil.getKeyboardHeightRatio():189 systemKeyboardHeightRatio:1.000000; userKeyboardHeightRatio:1.000000.
+01-01 06:35:10.612  1563  1563 I AndroidIME: AbstractIme.onActivate():86 LatinIme.onActivate() : EditorInfo = inputType=0x28001(Normal) imeOptions=0x42000000 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=com.adriy.notesbyadriy fieldId=-1 fieldName=null extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=9, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}], IncognitoMode = false, DeviceLocked = false
+01-01 06:35:10.613  1563  1563 I Delight5Facilitator: Delight5Facilitator.initializeForIme():777 initializeForIme() : Locale = [en_US], layout = qwerty
+01-01 06:35:10.614  1563  1563 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():55 cancelShutdown()
+01-01 06:35:10.617  1563  1563 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():67 syncLanguagePacks()
+01-01 06:35:10.617  1563  1563 I LatinIme: LatinIme.updateEnableInlineSuggestionsOnDecoderSideFlags():1003 inline flag updated to:false
+01-01 06:35:10.620  1563  6293 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():205 maybeScheduleAutoPackDownloadForFallback()
+01-01 06:35:10.620  1563  6293 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():195 maybeScheduleAutoPackDownload() for language tag en-US
+01-01 06:35:10.624  1563  1563 I KeyboardWrapper: KeyboardWrapper.consumeEvent():275 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+01-01 06:35:10.653  1563  1563 I KeyboardViewHelper: KeyboardViewHelper.getView():170 Get view with height ratio:1.000000
+01-01 06:35:10.668  1563  1563 I KeyboardViewUtil: KeyboardViewUtil.calculateMaxKeyboardBodyHeight():40 leave 354 height for app when screen height:2274, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1804
+01-01 06:35:10.670  1563  1563 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+01-01 06:35:10.670  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = HEADER, shownType = SHOW_OPTIONAL
+01-01 06:35:10.671  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = true
+01-01 06:35:10.671  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = BODY, shownType = SHOW_MANDATORY
+01-01 06:35:10.672  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = true
+01-01 06:35:10.672  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3483 setKeyboardViewShown() : type = FLOATING_CANDIDATES, shownType = HIDE
+01-01 06:35:10.673  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.setKeyboardViewShown():3530 setKeyboardViewShown() : shouldShow = false
+01-01 06:35:10.673  1563  1563 I KeyboardViewUtil: KeyboardViewUtil.calculateMaxKeyboardBodyHeight():40 leave 354 height for app when screen height:2274, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1804
+01-01 06:35:10.674  1563  1563 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+01-01 06:35:10.677  1563  1563 I DeviceModeUtil: DeviceModeUtil.getDeviceMode():122 Get device mode phone by ui mode:1 and smallestScreenWidthDp:411
+01-01 06:35:10.677  1563  1563 I KeyboardModeManager: KeyboardModeManager.setInputView():364 setInputView() : supportsOneHandedMode=true
+01-01 06:35:10.678  1563  1563 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+01-01 06:35:10.678  1563  1563 I AndroidIME: KeyboardViewManager.updateKeyboardBodyViewHolderPaddingBottom():604 Set finalPaddingBottom = 0 while keyboardBottomGapFromScreen = 0; navigationHeight = 126
+01-01 06:35:10.679  1563  1563 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+01-01 06:35:10.679  1563  1563 I AndroidIME: KeyboardViewManager.updateKeyboardBodyViewHolderPaddingBottom():604 Set finalPaddingBottom = 0 while keyboardBottomGapFromScreen = 0; navigationHeight = 126
+01-01 06:35:10.680  1563  1563 I KeyboardModeManager: KeyboardModeManager.setInputView():356 setInputView() : entry=hwn{languageTag=en-US, variant=qwerty, hasLocalizedResources=true, conditionCacheKey=_device=phone_device_size=default_enable_adaptive_text_editing=true_enable_inline_suggestions_on_client_side=false_enable_large_tablet_batch_1=false_enable_large_tablet_batch_2=false_enable_more_candidates_view_for_multilingual=false_enable_nav_redesign=false_enable_number_row=false_enable_preemptive_decode=true_enable_secondary_symbols=false_expressions=normal_four_or_more_letter_rows=false_keyboard_mode=normal_language=en-US_orientation=portrait_physical_keyboard=qwerty_show_secondary_digits=true_show_suggestions=true_split_with_duplicate_keys=true_variant=qwerty, imeDef.stringId=ime_english_united_states, imeDef.className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, imeDef.languageTag=en-US}
+01-01 06:35:10.682  1563  1563 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomatically():383 No private IME option set to start voice input.
+01-01 06:35:10.688  5714  5714 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+01-01 06:35:10.688  5714  5714 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+01-01 06:35:10.690  5714  5714 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+01-01 06:35:10.796  1563  1563 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():116 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+01-01 06:35:10.798   527  2005 I ImeTracker: com.adriy.notesbyadriy:d7dd29ba: onFailed at PHASE_WM_SHOW_IME_RUNNER
+01-01 06:35:10.801  1563  2805 I Delight5Decoder: Delight5DecoderWrapper.setKeyboardLayout():457 setKeyboardLayout()
+01-01 06:35:10.805  6671  6671 D InsetsController: show(ime(), fromIme=true)
+01-01 06:35:10.827  5714  5714 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+01-01 06:35:10.828  5714  5714 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+01-01 06:35:10.833  5714  5714 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+01-01 06:35:10.868  1563  2805 I Delight5Decoder: Delight5DecoderWrapper.setKeyboardLayout():457 setKeyboardLayout()
+01-01 06:35:10.899  6671  6705 D EGL_emulation: app_time_stats: avg=221.57ms min=90.18ms max=603.81ms count=5
+01-01 06:35:10.901  6671  6671 I ImeTracker: com.adriy.notesbyadriy:41469f: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+01-01 06:35:10.901  6671  6671 I ImeTracker: com.adriy.notesbyadriy:2451be60: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+01-01 06:35:10.903  6671  6671 I ImeTracker: com.adriy.notesbyadriy:140661b1: onCancelled at PHASE_CLIENT_ANIMATION_CANCEL
+01-01 06:35:10.906  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onFinishInputView():2241
+01-01 06:35:10.910  1563  1563 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():159 Tooltip with id spell_check_add_to_dictionary not found in tooltipManager.
+01-01 06:35:10.931  1563  1563 I InputBundle: InputBundle.consumeEvent():923 Skip consuming an event as keyboard status is 0
+01-01 06:35:10.932  1563  1563 I KeyboardWrapper: KeyboardWrapper.consumeEvent():275 Skip consuming an event as current keyboard is deactivated (state=0, keyboard existence=true)
+01-01 06:35:10.932  1563  1563 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():77 shutdown()
+01-01 06:35:10.933  1563  1563 I AndroidIME: AbstractIme.onDeactivate():207 LatinIme.onDeactivate()
+01-01 06:35:10.935  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.adriy.notesbyadriy fieldId=0 fieldName=null extras=null}, true)
+01-01 06:35:10.935  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+01-01 06:35:10.936  1563  1627 W ModuleManager: ModuleManager.loadModule():450 Module jjj is not available
+01-01 06:35:10.938  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+01-01 06:35:10.939  1563  1563 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+01-01 06:35:11.012  6671  6671 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+01-01 06:35:11.012  6671  6671 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+01-01 06:35:11.090  6671  6671 I ImeTracker: com.adriy.notesbyadriy:c59eefe1: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+01-01 06:35:11.090   527   598 I ImeTracker: com.adriy.notesbyadriy:c59eefe1: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 06:35:11.091  6671  6671 I ImeTracker: com.adriy.notesbyadriy:41469f: onHidden
+01-01 06:35:11.107  6671  6671 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+01-01 06:35:11.107  6671  6671 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+01-01 06:35:11.294  6671  6671 I ImeTracker: com.adriy.notesbyadriy:2451be60: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+01-01 06:35:11.298  6671  6671 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=ImeCallback=ImeOnBackInvokedCallback@7693812 Callback=android.window.IOnBackInvokedCallback$Stub$Proxy@3ca2a5b
+01-01 06:35:11.403   527   598 I ImeTracker: com.adriy.notesbyadriy:54dee750: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-01 06:35:11.403   527   598 I ImeTracker: com.adriy.notesbyadriy:54dee750: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 06:35:11.409  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+01-01 06:35:11.410  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+01-01 06:35:11.410  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.adriy.notesbyadriy fieldId=0 fieldName=null extras=null}, false)
+01-01 06:35:11.411  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+01-01 06:35:11.417  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+01-01 06:35:12.659  6671  6680 W System  : A resource failed to call release.
+01-01 06:35:12.659  6671  6680 W System  : A resource failed to call release.
+01-01 06:35:12.758  6671  6705 D EGL_emulation: app_time_stats: avg=490.91ms min=72.38ms max=1214.84ms count=3
+01-01 06:35:13.328  6671  6671 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@e245c99
+01-01 06:35:13.339   527  2203 W InputManager-JNI: Input channel object 'f03041b com.adriy.notesbyadriy/com.aidriy.app.MainActivity (client)' was disposed without first being removed with the input manager!
+01-01 06:35:13.375   527   598 I ImeTracker: com.adriy.notesbyadriy:8fc03cf1: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-01 06:35:13.375   527   598 I ImeTracker: com.adriy.notesbyadriy:8fc03cf1: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 06:35:13.379  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+01-01 06:35:13.380  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+01-01 06:35:13.380  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.adriy.notesbyadriy fieldId=0 fieldName=null extras=null}, false)
+01-01 06:35:13.380  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+01-01 06:35:13.380  1563  1563 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+01-01 06:35:13.395  6671  6705 D EGL_emulation: app_time_stats: avg=415.97ms min=100.73ms max=1811.15ms count=6
+01-01 06:35:14.463  6671  6697 D MediaCodecList: codecHandlesFormat: no format, so no extra checks
+01-01 06:35:14.464  6671  6752 D CCodec  : allocate(c2.android.aac.encoder)
+01-01 06:35:14.465  6671  6752 I Codec2Client: Available Codec2 services: "default" "software"
+01-01 06:35:14.466  6671  6752 I CCodec  : setting up 'default' as default (vendor) store
+01-01 06:35:14.468  6671  6752 I CCodec  : Created component [c2.android.aac.encoder]
+01-01 06:35:14.468  6671  6752 D CCodecConfig: read media type: audio/mp4a-latm
+01-01 06:35:14.469  6671  6752 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.max-count.values
+01-01 06:35:14.471  6671  6752 D ReflectedParamUpdater: extent() != 1 for single value type: output.subscribed-indices.values
+01-01 06:35:14.471  6671  6752 D ReflectedParamUpdater: extent() != 1 for single value type: input.buffers.allocator-ids.values
+01-01 06:35:14.472  6671  6752 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.allocator-ids.values
+01-01 06:35:14.472  6671  6752 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.allocator-ids.values
+01-01 06:35:14.472  6671  6752 D ReflectedParamUpdater: extent() != 1 for single value type: output.buffers.pool-ids.values
+01-01 06:35:14.472  6671  6752 D ReflectedParamUpdater: extent() != 1 for single value type: algo.buffers.pool-ids.values
+01-01 06:35:14.473  6671  6752 I CCodecConfig: query failed after returning 9 values (BAD_INDEX)
+01-01 06:35:14.474  6671  6752 D CCodecConfig: c2 config diff is Dict {
+01-01 06:35:14.474  6671  6752 D CCodecConfig:   c2::u32 coded.bitrate.value = 64000
+01-01 06:35:14.474  6671  6752 D CCodecConfig:   c2::u32 coded.pl.level = 0
+01-01 06:35:14.474  6671  6752 D CCodecConfig:   c2::u32 coded.pl.profile = 8192
+01-01 06:35:14.474  6671  6752 D CCodecConfig:   c2::u32 coding.aac-sbr-mode.value = 3
+01-01 06:35:14.474  6671  6752 D CCodecConfig:   c2::u32 input.buffers.max-size.value = 2048
+01-01 06:35:14.474  6671  6752 D CCodecConfig:   c2::u32 input.delay.value = 0
+01-01 06:35:14.474  6671  6752 D CCodecConfig:   string input.media-type.value = "audio/raw"
+01-01 06:35:14.474  6671  6752 D CCodecConfig:   string output.media-type.value = "audio/mp4a-latm"
+01-01 06:35:14.474  6671  6752 D CCodecConfig:   c2::u32 raw.channel-count.value = 1
+01-01 06:35:14.474  6671  6752 D CCodecConfig:   c2::u32 raw.sample-rate.value = 44100
+01-01 06:35:14.474  6671  6752 D CCodecConfig: }
+01-01 06:35:14.477  6671  6697 D MPEG4Writer: PreAllocation enabled
+01-01 06:35:14.486  6671  6697 D CodecSeeding: Seed: codec c2.android.aac.encoder, mediatype audio/mp4a-latm, overrideable 1
+01-01 06:35:14.486  6671  6697 D CodecProperties: setFeatureValue(_vq_eligible.device,1)
+01-01 06:35:14.486  6671  6697 D CodecProperties: setFeatureValue(_quality.target,1)
+01-01 06:35:14.486  6671  6697 D CodecSeeding: Seed: codec c2.android.aac.encoder, mediatype audio/mp4a-latm, overrideable 0
+01-01 06:35:14.486  6671  6697 D MediaCodec: shapeMediaFormat: deltas(0): AMessage(what = 0x00000000) = {
+01-01 06:35:14.486  6671  6697 D MediaCodec:   }
+01-01 06:35:14.486  6671  6752 D MediaCodec: flushMediametrics
+01-01 06:35:14.487  6671  6752 D CCodec  : [c2.android.aac.encoder] buffers are bound to CCodec for this session
+01-01 06:35:14.487  6671  6752 D CCodecConfig: no c2 equivalents for flags
+01-01 06:35:14.487  6671  6752 D CCodecConfig: no c2 equivalents for encoder
+01-01 06:35:14.488  6671  6752 D CCodecConfig: c2 config diff is   c2::u32 coded.bitrate.value = 96000
+01-01 06:35:14.488  6671  6752 W Codec2Client: query -- param skipped: index = 1107298332.
+01-01 06:35:14.488  6671  6752 D CCodec  : encoding statistics level = 0
+01-01 06:35:14.488  6671  6752 D CCodec  : setup formats input: AMessage(what = 0x00000000) = {
+01-01 06:35:14.488  6671  6752 D CCodec  :   int32_t sample-rate = 44100
+01-01 06:35:14.488  6671  6752 D CCodec  :   int32_t channel-count = 1
+01-01 06:35:14.488  6671  6752 D CCodec  :   int32_t max-input-size = 2048
+01-01 06:35:14.488  6671  6752 D CCodec  :   string mime = "audio/raw"
+01-01 06:35:14.488  6671  6752 D CCodec  :   int32_t android._config-pcm-encoding = 2
+01-01 06:35:14.488  6671  6752 D CCodec  : }
+01-01 06:35:14.489  6671  6752 D CCodec  : setup formats output: AMessage(what = 0x00000000) = {
+01-01 06:35:14.489  6671  6752 D CCodec  :   int32_t sample-rate = 44100
+01-01 06:35:14.489  6671  6752 D CCodec  :   int32_t bitrate = 96000
+01-01 06:35:14.489  6671  6752 D CCodec  :   int32_t channel-count = 1
+01-01 06:35:14.489  6671  6752 D CCodec  :   int32_t level = 0
+01-01 06:35:14.489  6671  6752 D CCodec  :   int32_t max-bitrate = 96000
+01-01 06:35:14.489  6671  6752 D CCodec  :   string mime = "audio/mp4a-latm"
+01-01 06:35:14.489  6671  6752 D CCodec  :   int32_t profile = 2
+01-01 06:35:14.489  6671  6752 D CCodec  : }
+01-01 06:35:14.490  6671  6752 I CCodecConfig: query failed after returning 9 values (BAD_INDEX)
+01-01 06:35:14.491  6671  6752 W Codec2Client: query -- param skipped: index = 1342179345.
+01-01 06:35:14.491  6671  6752 W Codec2Client: query -- param skipped: index = 2415921170.
+01-01 06:35:14.491  6671  6752 W Codec2Client: query -- param skipped: index = 3254792206.
+01-01 06:35:14.491  6671  6752 W Codec2Client: query -- param skipped: index = 3254792194.
+01-01 06:35:14.491  6671  6752 D C2Store : Using DMABUF Heaps
+01-01 06:35:14.492  6671  6752 D CCodecBufferChannel: [c2.android.aac.encoder#44] Created input block pool with allocatorID 16 => poolID 17 - OK (0)
+01-01 06:35:14.493  6671  6752 I CCodecBufferChannel: [c2.android.aac.encoder#44] Created output block pool with allocatorID 16 => poolID 28 - OK
+01-01 06:35:14.493  6671  6752 D CCodecBufferChannel: [c2.android.aac.encoder#44] Configured output block pool ids 28 => OK
+01-01 06:35:14.493  6671  6752 I DMABUFHEAPS: Using DMA-BUF heap named: system
+01-01 06:35:14.494   477  6757 D SimpleC2Component: Using output block pool with poolID 28 => got 28 - 0
+01-01 06:35:15.529  6671  6671 E FrameTracker: force finish cuj, time out: J<IME_INSETS_ANIMATION::0@1@com.adriy.notesbyadriy>
+01-01 06:35:17.433  6671  6697 D MPEG4Writer: fpathconf _PC_FILESIZEBITS:64
+01-01 06:35:17.433  6671  6697 D MPEG4Writer: File size limit set to 4503599627370495 bytes implicitly
+01-01 06:35:17.433  6671  6697 D MPEG4Writer: MP4WtrCtrlHlpLooper Started
+01-01 06:35:17.433  6671  6697 I MPEG4Writer: limits: 4503599627370495/0 bytes/us, bit rate: -1 bps and the estimated moov size 3192 bytes
+01-01 06:35:17.441  6671  6760 I MPEG4Writer: setStartTimestampUs: 0
+01-01 06:35:17.441  6671  6760 I MPEG4Writer: Earliest track starting time: 0
+01-01 06:35:17.657  6671  6671 E FrameTracker: force finish cuj, time out: J<IME_INSETS_ANIMATION::1@1@com.adriy.notesbyadriy>
+01-01 06:35:17.897  6671  6697 D MPEG4Writer: reset()
+01-01 06:35:17.897  6671  6697 D MPEG4Writer: Audio track stopping. Stop source
+01-01 06:35:17.897  6671  6697 D MPEG4Writer: Audio track source stopping
+01-01 06:35:17.898  6671  6697 D MPEG4Writer: Audio track source stopped
+01-01 06:35:17.898  6671  6760 V MediaWriter: Track event err/info msg:101, trackId:1, type:1000,val:-1011
+01-01 06:35:17.898  6671  6760 I MPEG4Writer: Received total/0-length (309/0) buffers and encoded 309 frames. - Audio
+01-01 06:35:17.898  6671  6760 I MPEG4Writer: Audio track drift time: 0 us
+01-01 06:35:17.898  6671  6697 D MPEG4Writer: Audio track stopped. Status:0. Stop source
+01-01 06:35:17.898  6671  6758 D MPEG4Writer: 0 chunks are written in the last batch
+01-01 06:35:17.899  6671  6697 D MPEG4Writer: WriterThread stopped. Status:0
+01-01 06:35:17.899  6671  6697 I MPEG4Writer: Adjust the moov start time from 0 us -> 0 us
+01-01 06:35:17.899  6671  6697 I MPEG4Writer: MOOV atom was written to the file
+01-01 06:35:17.899  6671  6697 D MPEG4Writer: release()
+01-01 06:35:17.899  6671  6697 D MPEG4Writer: ftruncate mPreAllocateFileEndOffset:91992 mOffset:1941 mMdatEndOffset:89332 diff:2660
+01-01 06:35:17.900  6671  6697 D MPEG4Writer: final fsync() takes 1 ms, file size 89332
+01-01 06:35:17.900  6671  6697 D MPEG4Writer: MP4WtrCtrlHlpLooper stopped
+01-01 06:35:17.901  6671  6697 D MPEG4Writer: Top 5 write durations(microseconds): #1:7 #2:7 #3:7 #4:8 #5:22
+01-01 06:35:17.901  6671  6752 D CCodecBufferChannel: [c2.android.aac.encoder#44] MediaCodec discarded an unknown buffer
+01-01 06:35:17.901  6671  6752 D CCodecBufferChannel: [c2.android.aac.encoder#44] MediaCodec discarded an unknown buffer
+01-01 06:35:17.901  6671  6752 D CCodecBufferChannel: [c2.android.aac.encoder#44] MediaCodec discarded an unknown buffer
+01-01 06:35:17.902  6671  6697 D MPEG4Writer: reset()
+01-01 06:35:17.902  6671  6697 D MPEG4Writer: Audio track stopping. Stop source
+01-01 06:35:17.902  6671  6697 E MPEG4Writer: Stop() called but track is not started or stopped
+01-01 06:35:17.902   477   883 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+01-01 06:35:17.902   477   883 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+01-01 06:35:17.903  6671  6752 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+01-01 06:35:17.905  6671  6752 D MediaCodec: flushMediametrics
+01-01 06:35:17.906  6671  6752 D MediaCodec: flushMediametrics
+01-01 06:35:17.906  6671  6752 W MediaCodec: no metrics handle found
+01-01 06:35:17.930  6671  6705 D EGL_emulation: app_time_stats: avg=1133.69ms min=54.99ms max=4323.39ms count=4
+01-01 06:35:18.899   839   839 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+01-01 06:35:20.948  1563  1627 I ProtoXDBBufferWrapper: ProtoXDBBufferWrapper.flushToStorage():153 Flushed 12 data item(s) to storage.
+01-01 06:35:21.505   839   839 D StatusBarIconController: ignoring old pipeline callback because the new wifi icon is enabled
+01-01 06:35:21.541   839   910 D SplashScreenView: Build android.window.SplashScreenView{dda6d53 V.E...... ......ID 0,0-0,0}
+01-01 06:35:21.541   839   910 D SplashScreenView: Icon: view: null drawable: null size: 0
+01-01 06:35:21.541   839   910 D SplashScreenView: Branding: view: android.view.View{4820690 G.ED..... ......I. 0,0-0,0 #10204ef android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+01-01 06:35:21.549  6671  6671 D LifecycleMonitor: Lifecycle status change: com.aidriy.app.MainActivity@a0af33f in: PAUSED
+01-01 06:35:21.550  6671  6671 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=com.aidriy.app.MainActivity@a0af33f
+01-01 06:35:21.560   404   404 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+01-01 06:35:21.591   340   340 D Zygote  : Forked child process 6763
+01-01 06:35:21.617  6671  6671 E FrameTracker: force finish cuj, time out: J<IME_INSETS_ANIMATION::0@1@com.adriy.notesbyadriy>
+01-01 06:35:21.618  6671  6671 E FrameTracker: force finish cuj, time out: J<IME_INSETS_ANIMATION::1@1@com.adriy.notesbyadriy>
+01-01 06:35:21.696  6763  6763 I tesbyadriy.test: Late-enabling -Xcheck:jni
+01-01 06:35:21.719  6763  6763 I tesbyadriy.test: Using CollectorTypeCC GC.
+01-01 06:35:21.719  6763  6763 W tesbyadriy.test: Unexpected CPU variant for x86: x86_64.
+01-01 06:35:21.719  6763  6763 W tesbyadriy.test: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+01-01 06:35:21.730   527  3634 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+01-01 06:35:21.750   417   433 I adbd    : jdwp connection from 6763
+01-01 06:35:21.871  6763  6763 D CompatibilityChangeReporter: Compat change id reported: 171979766; UID 10193; state: ENABLED
+01-01 06:35:21.872  6763  6763 D CompatibilityChangeReporter: Compat change id reported: 242716250; UID 10193; state: ENABLED
+01-01 06:35:21.874  1743  1743 I BgTaskExecutorImpl: Starting EXCLUSIVE background task UPLOAD_ASSISTANT_DEVICE_SETTINGS.
+01-01 06:35:21.884  1743  1743 I BgTaskExecutorImpl: Starting EXCLUSIVE background task INTERNAL_PERIODIC_TASK_SYNC.
+01-01 06:35:21.891  6763  6763 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.test.base.jar
+01-01 06:35:21.896  6763  6763 D nativeloader: Configuring clns-6 for other apk /system/framework/android.test.mock.jar. target_sdk_version=35, uses_libraries=ALL, library_path=/data/app/~~C36dZ1sI3TGYhhyuL09tuQ==/com.adriy.notesbyadriy.test-FRgmDR3fwr9F33u8hKKLwQ==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.adriy.notesbyadriy.test
+01-01 06:35:21.896  6763  6763 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.test.base.jar
+01-01 06:35:21.899  6763  6763 D nativeloader: Configuring clns-7 for other apk /system/framework/android.test.runner.jar. target_sdk_version=35, uses_libraries=ALL, library_path=/data/app/~~C36dZ1sI3TGYhhyuL09tuQ==/com.adriy.notesbyadriy.test-FRgmDR3fwr9F33u8hKKLwQ==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.adriy.notesbyadriy.test
+01-01 06:35:21.900  6763  6763 W ziparchive: Unable to open '/data/app/~~C36dZ1sI3TGYhhyuL09tuQ==/com.adriy.notesbyadriy.test-FRgmDR3fwr9F33u8hKKLwQ==/base.dm': No such file or directory
+01-01 06:35:21.900  6763  6763 W ziparchive: Unable to open '/data/app/~~C36dZ1sI3TGYhhyuL09tuQ==/com.adriy.notesbyadriy.test-FRgmDR3fwr9F33u8hKKLwQ==/base.dm': No such file or directory
+01-01 06:35:21.910  1743  1743 I BgTaskExecutorImpl: Starting PERIODIC background task OPA_ASSISTANT_LANGUAGE_TRANSITION_TASK.
+01-01 06:35:21.916  1743  3198 W SearchServiceCore: Abort, client detached.
+01-01 06:35:21.916  1743  3198 W SearchServiceCore: Abort, client detached.
+01-01 06:35:21.920  1743  3198 W SearchServiceCore: Abort, client detached.
+01-01 06:35:21.926  1743  3250 W LocationOracle: getBestLocation(): no location is available
+01-01 06:35:21.927  1743  6777 I NetworkRecognitionRnr: Using pair HTTP connection
+01-01 06:35:21.946  1743  3233 I A       : [Upload] Connected
+01-01 06:35:21.946  6763  6763 D nativeloader: Configuring clns-8 for other apk /data/app/~~C36dZ1sI3TGYhhyuL09tuQ==/com.adriy.notesbyadriy.test-FRgmDR3fwr9F33u8hKKLwQ==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~C36dZ1sI3TGYhhyuL09tuQ==/com.adriy.notesbyadriy.test-FRgmDR3fwr9F33u8hKKLwQ==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.adriy.notesbyadriy.test
+01-01 06:35:21.953  1743  2349 W CronetNetworkRqstWrppr: Upload request without a content type.
+01-01 06:35:21.960  6763  6763 V GraphicsEnvironment: Currently set values for:
+01-01 06:35:21.960  6763  6763 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+01-01 06:35:21.960  6763  6763 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+01-01 06:35:21.961  6763  6763 V GraphicsEnvironment: ANGLE GameManagerService for com.adriy.notesbyadriy.test: false
+01-01 06:35:21.961  6763  6763 V GraphicsEnvironment: com.adriy.notesbyadriy.test is not listed in per-application setting
+01-01 06:35:21.961  6763  6763 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+01-01 06:35:21.972  1743  2275 W LocationOracle: No location returned by GMS core getLastLocation()
+01-01 06:35:21.977  1743  3233 I NetworkRecognitionRnr: Using pair HTTP connection
+01-01 06:35:21.978  1743  3250 I A       : [Upload] Connected
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: Exception in upload method
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: com.google.android.apps.gsa.shared.r.d: Error code: 262182
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.ab.bk.d(PG:5)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.gsa.c.a.ar.d(PG:1)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.gsa.c.a.bo.b(PG:5)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.gsa.c.a.e.a(PG:2)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.gsa.c.a.a.run(PG:2)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.bf.execute(PG:1)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.i(PG:1)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:12)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.j.a(PG:1)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.j.a(PG:1)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.j.a(PG:1)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.j.a(PG:1)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.c.a(PG:1)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.bu.cancel(PG:1)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:17)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.staticplugins.bk.b.h.run(PG:2)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.bf.execute(PG:1)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.i(PG:1)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:12)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.j.a(PG:1)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.aj.a(PG:2)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:2)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.c.a(PG:1)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:3)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:8)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.o.c(PG:2)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.r.a(PG:1)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.staticplugins.dc.a.c.e(PG:2)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.staticplugins.dc.a.c.c(PG:3)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.staticplugins.dc.a.e.a(PG:5)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.n.hh(PG:1)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.cd.g.a.f.e(PG:2)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.speech.k.a.g.d(PG:22)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.speech.k.a.g.ks(PG:6)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.o.e(PG:14)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.p.run(PG:1)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.e.run(PG:2)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at java.lang.Thread.run(Thread.java:1012)
+01-01 06:35:21.979  1743  2344 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.l.run(PG:5)
+01-01 06:35:21.979  1743  1743 E A       : onError
+01-01 06:35:21.979  1743  1743 E A       : com.google.android.apps.gsa.shared.speech.a.m: errorCode: 65561, engine: 2
+01-01 06:35:21.979  1743  1743 E A       : 	at com.google.android.apps.gsa.staticplugins.dc.a.e.a(PG:3)
+01-01 06:35:21.979  1743  1743 E A       : 	at com.google.android.apps.gsa.s3.n.hh(PG:1)
+01-01 06:35:21.979  1743  1743 E A       : 	at com.google.cd.g.a.f.e(PG:2)
+01-01 06:35:21.979  1743  1743 E A       : 	at com.google.android.apps.gsa.speech.k.a.g.d(PG:22)
+01-01 06:35:21.979  1743  1743 E A       : 	at com.google.android.apps.gsa.speech.k.a.g.ks(PG:6)
+01-01 06:35:21.979  1743  1743 E A       : 	at com.google.android.apps.gsa.s3.o.e(PG:14)
+01-01 06:35:21.979  1743  1743 E A       : 	at com.google.android.apps.gsa.s3.p.run(PG:1)
+01-01 06:35:21.979  1743  1743 E A       : 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+01-01 06:35:21.979  1743  1743 E A       : 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+01-01 06:35:21.979  1743  1743 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.e.run(PG:2)
+01-01 06:35:21.979  1743  1743 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
+01-01 06:35:21.979  1743  1743 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
+01-01 06:35:21.979  1743  1743 E A       : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+01-01 06:35:21.979  1743  1743 E A       : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+01-01 06:35:21.979  1743  1743 E A       : 	at java.lang.Thread.run(Thread.java:1012)
+01-01 06:35:21.979  1743  1743 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.l.run(PG:5)
+01-01 06:35:21.979  1743  1743 E A       : Caused by: com.google.android.apps.gsa.shared.speech.a.o: errorCode: 65586, engine: 2
+01-01 06:35:21.979  1743  1743 E A       : 	... 15 more
+01-01 06:35:21.979  1743  1743 E A       : Caused by: com.google.android.apps.gsa.shared.speech.a.k: errorCode: 401, engine: 2
+01-01 06:35:21.979  1743  1743 E A       : 	at com.google.android.apps.gsa.assistant.shared.n.h.a(PG:5)
+01-01 06:35:21.979  1743  1743 E A       : 	at com.google.android.apps.gsa.s3.producers.j.hE(PG:2)
+01-01 06:35:21.979  1743  1743 E A       : 	at com.google.android.apps.gsa.speech.k.a.g.d(PG:16)
+01-01 06:35:21.979  1743  1743 E A       : 	... 12 more
+01-01 06:35:21.979  1743  1743 W A       : Failed to sync device settings.
+01-01 06:35:21.979  1743  1743 I A       : Retrying to sync device settings.
+01-01 06:35:22.002  6763  6786 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+01-01 06:35:22.009  6763  6786 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+01-01 06:35:22.017  6671  6671 D LifecycleMonitor: Lifecycle status change: com.aidriy.app.MainActivity@a0af33f in: STOPPED
+01-01 06:35:22.018  6671  6671 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=com.aidriy.app.MainActivity@a0af33f
+01-01 06:35:22.018  6763  6786 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+01-01 06:35:22.024  6763  6763 D CompatibilityChangeReporter: Compat change id reported: 237531167; UID 10193; state: DISABLED
+01-01 06:35:22.025  6763  6763 W OpenGLRenderer: Unknown dataspace 0
+01-01 06:35:22.060   404   404 I BpBinder: onLastStrongRef automatically unlinking death recipients:
+01-01 06:35:22.075  6763  6784 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+01-01 06:35:22.087  6671  6671 D LifecycleMonitor: Lifecycle status change: com.aidriy.app.MainActivity@a0af33f in: DESTROYED
+01-01 06:35:22.088  6671  6671 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+01-01 06:35:22.089  6671  6671 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@787e1c6
+01-01 06:35:22.093   527  2276 W InputManager-JNI: Input channel object '2c77ef2 com.adriy.notesbyadriy/com.aidriy.app.MainActivity (client)' was disposed without first being removed with the input manager!
+01-01 06:35:22.140  6671  6692 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@9302ae]
+01-01 06:35:22.142  6671  6692 E TestRunner: failed: tour(com.aidriy.app.ScreenshotTour)
+01-01 06:35:22.146  6671  6692 E TestRunner: ----- begin exception -----
+01-01 06:35:22.146  6671  6692 E TestRunner: androidx.compose.ui.test.ComposeTimeoutException: Condition (at least one node matches (TestTag = 'speech_download_ok')) still not satisfied after 8000 ms
+01-01 06:35:22.146  6671  6692 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.waitUntil(ComposeUiTest.android.kt:441)
+01-01 06:35:22.146  6671  6692 E TestRunner: 	at androidx.compose.ui.test.ComposeUiTestKt.waitUntilAtLeastOneExists(ComposeUiTest.kt:236)
+01-01 06:35:22.146  6671  6692 E TestRunner: 	at androidx.compose.ui.test.junit4.AndroidComposeTestRule.waitUntilAtLeastOneExists(AndroidComposeTestRule.android.kt:322)
+01-01 06:35:22.146  6671  6692 E TestRunner: 	at com.aidriy.app.ScreenshotTour.waitForTag(ScreenshotTour.kt:51)
+01-01 06:35:22.146  6671  6692 E TestRunner: 	at com.aidriy.app.ScreenshotTour.speechTour(ScreenshotTour.kt:406)
+01-01 06:35:22.146  6671  6692 E TestRunner: 	at com.aidriy.app.ScreenshotTour.aiTour(ScreenshotTour.kt:387)
+01-01 06:35:22.146  6671  6692 E TestRunner: 	at com.aidriy.app.ScreenshotTour.tour(ScreenshotTour.kt:235)
+01-01 06:35:22.146  6671  6692 E TestRunner: 	at java.lang.reflect.Method.invoke(Native Method)
+01-01 06:35:22.146  6671  6692 E TestRunner: 	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)
+01-01 06:35:22.146  6671  6692 E TestRunner: 	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+01-01 06:35:22.146  6671  6692 E TestRunner: 	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)
+01-01 06:35:22.146  6671  6692 E TestRunner: 	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+01-01 06:35:22.146  6671  6692 E TestRunner: 	at org.junit.rules.ExternalResource$1.evaluate(ExternalResource.java:54)
+01-01 06:35:22.146  6671  6692 E TestRunner: 	at androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$1$evaluate$1.invoke(AndroidComposeTestRule.android.kt:272)
+01-01 06:35:22.146  6671  6692 E TestRunner: 	at androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$1$evaluate$1.invoke(AndroidComposeTestRule.android.kt:271)
+01-01 06:35:22.146  6671  6692 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$AndroidComposeUiTestImpl.withDisposableContent(ComposeUiTest.android.kt:505)
+01-01 06:35:22.146  6671  6692 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1$1$1$1$1.invoke(ComposeUiTest.android.kt:333)
+01-01 06:35:22.146  6671  6692 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment.withComposeIdlingResource(ComposeUiTest.android.kt:385)
+01-01 06:35:22.146  6671  6692 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment.access$withComposeIdlingResource(ComposeUiTest.android.kt:219)
+01-01 06:35:22.146  6671  6692 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1$1$1$1.invoke(ComposeUiTest.android.kt:332)
+01-01 06:35:22.146  6671  6692 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment.withWindowRecomposer(ComposeUiTest.android.kt:359)
+01-01 06:35:22.146  6671  6692 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment.access$withWindowRecomposer(ComposeUiTest.android.kt:219)
+01-01 06:35:22.146  6671  6692 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1$1$1.invoke(ComposeUiTest.android.kt:331)
+01-01 06:35:22.146  6671  6692 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment.withTestCoroutines(ComposeUiTest.android.kt:372)
+01-01 06:35:22.146  6671  6692 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment.access$withTestCoroutines(ComposeUiTest.android.kt:219)
+01-01 06:35:22.146  6671  6692 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1$1.invoke(ComposeUiTest.android.kt:330)
+01-01 06:35:22.146  6671  6692 E TestRunner: 	at androidx.compose.ui.test.EspressoLink.withStrategy(EspressoLink.android.kt:66)
+01-01 06:35:22.146  6671  6692 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1$1.invoke(ComposeUiTest.android.kt:329)
+01-01 06:35:22.146  6671  6692 E TestRunner: 	at androidx.compose.ui.test.IdlingResourceRegistry.withRegistry(IdlingResourceRegistry.jvm.kt:155)
+01-01 06:35:22.146  6671  6692 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment$runTest$1.invoke(ComposeUiTest.android.kt:328)
+01-01 06:35:22.146  6671  6692 E TestRunner: 	at androidx.compose.ui.test.ComposeRootRegistry.withRegistry(ComposeRootRegistry.android.kt:146)
+01-01 06:35:22.146  6671  6692 E TestRunner: 	at androidx.compose.ui.test.AndroidComposeUiTestEnvironment.runTest(ComposeUiTest.android.kt:327)
+01-01 06:35:22.146  6671  6692 E TestRunner: 	at androidx.compose.ui.test.junit4.AndroidComposeTestRule$apply$1.evaluate(AndroidComposeTestRule.android.kt:271)
+01-01 06:35:22.146  6671  6692 E TestRunner: 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+01-01 06:35:22.146  6671  6692 E TestRunner: 	at org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)
+01-01 06:35:22.146  6671  6692 E TestRunner: 	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)
+01-01 06:35:22.146  6671  6692 E TestRunner: 	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:103)
+01-01 06:35:22.146  6671  6692 E TestRunner: 	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:63)
+01-01 06:35:22.146  6671  6692 E TestRunner: 	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+01-01 06:35:22.148  6671  6692 E TestRunner: 	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+01-01 06:35:22.148  6671  6692 E TestRunner: 	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+01-01 06:35:22.148  6671  6692 E TestRunner: 	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+01-01 06:35:22.148  6671  6692 E TestRunner: 	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+01-01 06:35:22.148  6671  6692 E TestRunner: 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+01-01 06:35:22.148  6671  6692 E TestRunner: 	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+01-01 06:35:22.148  6671  6692 E TestRunner: 	at androidx.test.ext.junit.runners.AndroidJUnit4.run(AndroidJUnit4.java:162)
+01-01 06:35:22.148  6671  6692 E TestRunner: 	at org.junit.runners.Suite.runChild(Suite.java:128)
+01-01 06:35:22.148  6671  6692 E TestRunner: 	at org.junit.runners.Suite.runChild(Suite.java:27)
+01-01 06:35:22.148  6671  6692 E TestRunner: 	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+01-01 06:35:22.148  6671  6692 E TestRunner: 	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+01-01 06:35:22.148  6671  6692 E TestRunner: 	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+01-01 06:35:22.148  6671  6692 E TestRunner: 	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+01-01 06:35:22.148  6671  6692 E TestRunner: 	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+01-01 06:35:22.148  6671  6692 E TestRunner: 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+01-01 06:35:22.148  6671  6692 E TestRunner: 	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+01-01 06:35:22.148  6671  6692 E TestRunner: 	at org.junit.runner.JUnitCore.run(JUnitCore.java:137)
+01-01 06:35:22.148  6671  6692 E TestRunner: 	at org.junit.runner.JUnitCore.run(JUnitCore.java:115)
+01-01 06:35:22.148  6671  6692 E TestRunner: 	at androidx.test.internal.runner.TestExecutor.execute(TestExecutor.java:68)
+01-01 06:35:22.148  6671  6692 E TestRunner: 	at androidx.test.internal.runner.TestExecutor.execute(TestExecutor.java:59)
+01-01 06:35:22.148  6671  6692 E TestRunner: 	at androidx.test.runner.AndroidJUnitRunner.onStart(AndroidJUnitRunner.java:463)
+01-01 06:35:22.148  6671  6692 E TestRunner: 	at android.app.Instrumentation$InstrumentationThread.run(Instrumentation.java:2402)
+01-01 06:35:22.148  6671  6692 E TestRunner: ----- end exception -----
+01-01 06:35:22.152  6671  6692 I TestRunner: finished: tour(com.aidriy.app.ScreenshotTour)

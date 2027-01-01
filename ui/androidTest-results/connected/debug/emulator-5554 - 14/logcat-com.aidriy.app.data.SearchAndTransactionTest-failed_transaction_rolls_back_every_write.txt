@@ -1,0 +1,2 @@
+01-01 06:35:24.094  6671  6692 I TestRunner: started: failed_transaction_rolls_back_every_write(com.aidriy.app.data.SearchAndTransactionTest)
+01-01 06:35:24.110  6671  6692 I TestRunner: finished: failed_transaction_rolls_back_every_write(com.aidriy.app.data.SearchAndTransactionTest)

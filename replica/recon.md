@@ -1,7 +1,7 @@
 # Peta recon: ElevenLabs (Android)
 
 - **Cakupan:** Text to Speech (TTS), pemilihan suara, riwayat, dan ekspor.
-- **Untuk:** pemilik NotesByAdriy. Asumsi: dibuat sebagai fitur di dalam aplikasi ini, belum dikonfirmasi.
+- **Untuk:** pemilik NotesByAdriy. Dibuat sebagai fitur di dalam aplikasi ini.
 - **Tanggal:** 2027-01-01
 
 ## Baca dulu: batasan hukum
@@ -139,7 +139,7 @@ Relasi: SpeechProject 1-n SpeechBlock, SpeechProject 1-n Generation, Voice 1-n S
 
 ## Matriks fitur
 
-Lihat `features.csv`. Wajib: 13, sebaiknya: 9, opsional: 4, dilewati: 5.
+Lihat `features.csv`. Wajib: 13, sebaiknya: 10, opsional: 4, dilewati: 6.
 
 ## Patokan harga dan batas
 
@@ -173,7 +173,6 @@ Saran: mulai dari suara bawaan Android, lalu tambahkan satu penyedia lewat antar
 
 Yang sudah ada di NotesByAdriy dan bisa dipakai lagi: penyimpanan API key terenkripsi, pola adapter penyedia AI, Room, FileProvider untuk berbagi, dan Supabase.
 
-## Keputusan yang masih terbuka
+## Keputusan terbuka
 
-1. Fitur di dalam NotesByAdriy (disarankan) atau aplikasi terpisah?
-2. Penyedia suara kedua setelah suara bawaan Android.
+Tidak ada. Keduanya sudah diputuskan di `architecture.md`: fitur di dalam NotesByAdriy, dan Gemini TTS sebagai mesin kedua.

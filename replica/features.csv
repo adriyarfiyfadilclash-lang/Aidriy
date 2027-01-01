@@ -2,7 +2,7 @@ feature,area,priority,original,clone,notes
 Tulis atau tempel naskah di editor,editor,must,yes,no,S02
 Pilih suara dari sheet suara,suara,must,yes,no,S03
 Putar contoh suara sebelum memilih,suara,must,yes,no,S03
-Cari suara dan filter bahasa/gender/usia,suara,must,yes,no,S03 S04
+Cari suara dan filter bahasa/gender/usia,suara,must,yes,no,S03 S04; filter gender hanya jika mesin menyediakan datanya
 Buat audio dari naskah,audio,must,yes,no,S02
 Putar jeda dan geser posisi hasil audio,audio,must,yes,no,S06
 Riwayat hasil audio,riwayat,must,yes,no,S07
@@ -14,11 +14,11 @@ Pesan jelas saat offline atau kuota habis,keandalan,must,yes,no,Perilaku aslinya
 Tandai suara favorit,suara,should,yes,no,S03 ikon hati
 Banyak pembicara dalam satu naskah,editor,should,yes,no,S02 tombol tambah pembicara
 Label emosi di dalam naskah,editor,should,yes,no,S02; hanya bila mesin suara mendukung
-Atur stabilitas dan kemiripan suara,pengaturan suara,should,yes,no,S05; nama dan rentang ikut mesin yang dipakai
+Atur stabilitas dan kemiripan suara,pengaturan suara,skip,yes,skip,Parameter khas model ElevenLabs; kedua mesin kita tidak punya. Diganti gaya bicara
 Pilih model suara,pengaturan suara,should,yes,no,S05
 Daftar proyek terbaru di beranda,beranda,should,yes,no,S01
 Hapus dan ganti nama hasil,riwayat,should,yes,no,S07; ganti nama belum terverifikasi
-Pilihan format MP3 atau WAV,ekspor,should,yes,no,Terdokumentasi di web
+Pilihan format audio (M4A atau WAV),ekspor,should,yes,no,Aslinya MP3/WAV/M4A/FLAC; Android tidak punya encoder MP3 bawaan
 Koleksi suara tematik,suara,could,yes,no,S03 kartu koleksi
 Buat suara dari deskripsi teks,suara,could,yes,no,S08; butuh mesin yang mendukung
 Kloning suara sendiri dengan persetujuan,suara,could,yes,no,S09; wajib pernyataan izin pemilik suara
@@ -30,3 +30,5 @@ Gambar video musik dan lip sync,kreatif,skip,yes,skip,Di luar cakupan TTS
 Model suara milik ElevenLabs,mesin suara,skip,yes,skip,Milik mereka; kebijakan melarang pemakaian untuk produk pesaing
 Katalog suara komunitas dan imbalannya,suara,skip,yes,skip,Jaringan dan lisensi pemilik suara
 Sinkronisasi dengan akun ElevenLabs,akun,skip,yes,skip,Akun dan layanan milik mereka
+Atur gaya bicara per blok,pengaturan suara,should,no,no,Tambahan kita: hanya Gemini
+Simpan hasil ke Berkas,integrasi catatan,should,no,no,Tambahan kita: ikut cadangan dan sinkronisasi

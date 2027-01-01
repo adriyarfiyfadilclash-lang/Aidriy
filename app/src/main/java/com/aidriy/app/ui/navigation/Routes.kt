@@ -27,6 +27,7 @@ object Routes {
     const val SEARCH = "search"
     const val TEMPLATES = "templates"
     const val SCAN = "scan"
+    const val SPEECH = "suara?$ARG_PREFILL={$ARG_PREFILL}"
     const val AI_TOOLS = "ai/tools"
     const val AI_HISTORY = "ai/history"
     const val FILES_FOLDER = "files/folder?$ARG_FOLDER_ID={$ARG_FOLDER_ID}&$ARG_KIND={$ARG_KIND}"
@@ -63,6 +64,9 @@ object Routes {
         val params = listOfNotNull(folderId?.let { "$ARG_FOLDER_ID=$it" }, kind?.let { "$ARG_KIND=${it.name}" })
         return if (params.isEmpty()) "files/folder" else "files/folder?" + params.joinToString("&")
     }
+
+    /** Text to speech; [prefill] = PrefillStore key of the text to read. */
+    fun speech(prefill: String? = null) = if (prefill == null) "suara" else "suara?$ARG_PREFILL=$prefill"
 
     fun fileViewer(fileId: String) = "files/view/$fileId"
 }

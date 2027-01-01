@@ -6,4 +6,6 @@
     <cache-path name="camera" path="camera/" />
     <!-- Backup files prepared for sharing. -->
     <cache-path name="backup" path="backup/" />
+    <!-- Voice recordings (Suara). -->
+    <files-path name="suara" path="suara/" />
 </paths>

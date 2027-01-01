@@ -46,6 +46,7 @@ import com.aidriy.app.ui.settings.ProfileSettingsScreen
 import com.aidriy.app.ui.settings.SecuritySettingsScreen
 import com.aidriy.app.ui.settings.SettingsActions
 import com.aidriy.app.ui.settings.SettingsHomeScreen
+import com.aidriy.app.ui.speech.SpeechRoute
 import java.time.LocalDate
 
 private const val FADE_MILLIS = 180
@@ -101,6 +102,7 @@ fun AidriyNavHost(
                     openTemplates = { nav.navigate(Routes.TEMPLATES) },
                     openIdeas = { nav.navigate(Routes.IDEAS) },
                     openJournal = openJournal,
+                    openSpeech = { nav.navigate(Routes.speech()) },
                 ),
             )
         }
@@ -166,6 +168,7 @@ fun AidriyNavHost(
                 onClose = dropUnlessResumed { back() },
                 onOpenFile = openFile,
                 onOpenAiSettings = { nav.navigate(Routes.SETTINGS_AI) },
+                onReadAloud = { text -> nav.navigate(Routes.speech(PrefillStore.put("", text))) },
                 onOpenNote = openNote,
                 onCreateNoteTitled = { title -> nav.navigate(Routes.noteEditor(prefill = PrefillStore.put(title, ""))) },
             )
@@ -207,6 +210,12 @@ fun AidriyNavHost(
                     }
                 },
             )
+        }
+        composable(
+            route = Routes.SPEECH,
+            arguments = listOf(navArgument(Routes.ARG_PREFILL) { type = NavType.StringType; nullable = true; defaultValue = null }),
+        ) {
+            SpeechRoute(onBack = dropUnlessResumed { back() })
         }
         composable(Routes.SEARCH) {
             SearchRoute(

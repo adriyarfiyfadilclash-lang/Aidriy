@@ -17,6 +17,7 @@ import com.aidriy.app.data.settings.SecretStore
 import com.aidriy.app.data.cloud.CloudAuth
 import com.aidriy.app.data.cloud.SessionStore
 import com.aidriy.app.data.repository.TagWriter
+import com.aidriy.app.data.speech.SpeechRepository
 import com.aidriy.app.data.sync.SyncManager
 import com.aidriy.app.data.settings.SettingsRepository
 import com.aidriy.app.domain.repository.IdeaRepository
@@ -50,6 +51,7 @@ interface AppContainer {
     val backupManager: BackupManager
     val ocrService: OcrService
     val appLock: AppLockManager
+    val speechRepository: SpeechRepository
 }
 
 class DefaultAppContainer(context: Context) : AppContainer {
@@ -107,6 +109,10 @@ class DefaultAppContainer(context: Context) : AppContainer {
     override val backupManager: BackupManager by lazy { BackupManager(appContext, database, fileRepository) }
     override val appLock: AppLockManager by lazy { AppLockManager(settingsRepository, appScope) }
 
+    override val speechRepository: SpeechRepository by lazy {
+        SpeechRepository(appContext, fileRepository, timeProvider, UuidGenerator, appScope)
+    }
+
     override val syncManager: SyncManager by lazy {
         SyncManager(
             context = appContext,
@@ -115,6 +121,7 @@ class DefaultAppContainer(context: Context) : AppContainer {
             sessions = SessionStore(appContext),
             auth = CloudAuth(),
             storageDir = { fileRepository.storageDir },
+            wipeExtras = { speechRepository.wipe() },
             scope = appScope,
         )
     }

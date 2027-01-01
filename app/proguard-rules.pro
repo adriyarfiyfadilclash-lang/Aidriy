@@ -4,3 +4,6 @@
 # PdfBox-Android: optional JPEG2000 decoder is not bundled.
 -dontwarn com.gemalto.jp2.**
 -dontwarn org.bouncycastle.**
+
+# ONNX Runtime (Suara): native code looks these classes up by name.
+-keep class ai.onnxruntime.** { *; }

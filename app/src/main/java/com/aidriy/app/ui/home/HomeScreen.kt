@@ -25,6 +25,7 @@ import androidx.compose.material.icons.outlined.EditNote
 import androidx.compose.material.icons.outlined.Lightbulb
 import androidx.compose.material.icons.outlined.Menu
 import androidx.compose.material.icons.outlined.Mic
+import androidx.compose.material.icons.outlined.RecordVoiceOver
 import androidx.compose.material.icons.outlined.MoreVert
 import androidx.compose.material.icons.outlined.Search
 import androidx.compose.material.icons.outlined.Tune
@@ -90,6 +91,7 @@ data class HomeActions(
     val openTemplates: () -> Unit,
     val openIdeas: () -> Unit,
     val openJournal: (LocalDate) -> Unit,
+    val openSpeech: () -> Unit,
 )
 
 /** Stateful entry point: wires the ViewModel to the stateless [HomeScreen]. */
@@ -264,6 +266,11 @@ fun HomeScreen(
                         { actions.openJournal(uiState.today) }, Modifier.weight(1f).testTag("quick_journal"),
                     )
                 }
+                QuickActionCard(
+                    Icons.Outlined.RecordVoiceOver, AidriyColors.accent(AccentKey.ORANGE),
+                    stringResource(R.string.qa_speech), stringResource(R.string.qa_speech_sub),
+                    actions.openSpeech, Modifier.fillMaxWidth().testTag("quick_speech"),
+                )
             }
         }
         item {

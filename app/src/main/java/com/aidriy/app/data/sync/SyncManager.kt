@@ -68,6 +68,8 @@ class SyncManager internal constructor(
     private val sessions: SessionStore,
     private val auth: CloudAuth,
     private val storageDir: () -> File,
+    /** Personal files outside the database and Berkas (voice recordings). */
+    private val wipeExtras: suspend () -> Unit,
     private val scope: CoroutineScope,
 ) {
     private val _state = MutableStateFlow(CloudState(email = sessions.session.value?.email, lastSyncAt = sessions.lastSyncAt))
@@ -196,6 +198,7 @@ class SyncManager internal constructor(
         db.syncDao().setPaused(1)
         db.clearAllTables()
         storageDir().listFiles()?.forEach { it.delete() }
+        wipeExtras()
         // clearAllTables also emptied sync_meta: put the row back (paused).
         SyncTriggers.install(db.openHelper.writableDatabase)
         db.syncDao().setPaused(1)

@@ -136,4 +136,45 @@
     <string name="journal_deleted_elsewhere">Entri ini sudah dihapus. Simpan lagi untuk membuat entri baru.</string>
     <string name="journal_invalid_date">Tanggal tidak valid.</string>
 
+    <!-- Suara (text to speech) -->
+    <string name="speech_title">Suara</string>
+    <string name="qa_speech">Teks jadi suara</string>
+    <string name="qa_speech_sub">Dibacakan suara natural, gratis</string>
+    <string name="speech_from_note">Jadikan suara</string>
+    <string name="speech_hint">Tulis atau tempel teks yang mau dibacakan</string>
+    <string name="speech_count">%1$d / %2$d karakter</string>
+    <string name="speech_pick_voice">Pilih suara</string>
+    <string name="speech_selected">Dipilih</string>
+    <string name="speech_female">Wanita</string>
+    <string name="speech_male">Pria</string>
+    <string name="speech_sample">Dengar contoh suara %1$s</string>
+    <string name="speech_slow">Pelan</string>
+    <string name="speech_normal">Normal</string>
+    <string name="speech_fast">Cepat</string>
+    <string name="speech_generate">Buat suara</string>
+    <string name="speech_ai_note">Suara dibuat AI langsung di HP ini. Teksmu tidak dikirim ke mana pun.</string>
+    <string name="speech_results">Hasil</string>
+    <string name="speech_empty_title">Belum ada suara</string>
+    <string name="speech_empty_body">Tulis teks, pilih suara, lalu ketuk Buat suara.</string>
+    <string name="speech_play">Putar</string>
+    <string name="speech_pause">Jeda</string>
+    <string name="speech_save_files">Simpan ke Berkas</string>
+    <string name="speech_saved_files">Tersimpan di Berkas.</string>
+    <string name="speech_downloading">Mengunduh suara: %1$s dari %2$s</string>
+    <string name="speech_generating">Membuat suara: bagian %1$d dari %2$d</string>
+    <string name="speech_keep_open">Biarkan aplikasi tetap terbuka.</string>
+    <string name="speech_download_title">Unduh suara dulu</string>
+    <string name="speech_download_body">Cukup sekali, ukurannya %1$s. Sebaiknya pakai Wi-Fi. Setelah itu fitur ini gratis dan bisa dipakai tanpa internet.\n\nJangan dipakai untuk menipu, meniru orang lain tanpa izin, atau melanggar hukum. Dengan mengunduh, kamu menyetujui lisensi modelnya.</string>
+    <string name="speech_license">Baca lisensi Supertonic 3</string>
+    <string name="speech_download_ok">Unduh</string>
+    <string name="speech_delete_title">Hapus suara ini?</string>
+    <string name="speech_delete_body">Rekaman ini akan dihapus dari HP.</string>
+    <string name="speech_error_empty">Tulis teksnya dulu.</string>
+    <string name="speech_error_too_long">Teks terlalu panjang (maksimal %1$d karakter). Bagi jadi beberapa bagian.</string>
+    <string name="speech_error_offline">Tidak ada internet. Unduhan akan dilanjutkan saat kamu coba lagi.</string>
+    <string name="speech_error_download">Unduhan gagal. Coba lagi beberapa saat.</string>
+    <string name="speech_error_space">Ruang penyimpanan HP tidak cukup. Kosongkan sekitar 200 MB.</string>
+    <string name="speech_error_failed">Suara gagal dibuat. Tutup aplikasi lain, lalu coba lagi.</string>
+    <string name="speech_error_play">Rekaman ini tidak bisa diputar.</string>
+
 </resources>

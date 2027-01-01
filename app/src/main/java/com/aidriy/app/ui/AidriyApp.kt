@@ -19,6 +19,7 @@ import androidx.compose.material.icons.outlined.Description
 import androidx.compose.material.icons.outlined.Forum
 import androidx.compose.material.icons.outlined.Lightbulb
 import androidx.compose.material.icons.outlined.PushPin
+import androidx.compose.material.icons.outlined.RecordVoiceOver
 import androidx.compose.material.icons.outlined.Search
 import androidx.compose.material.icons.outlined.Settings
 import androidx.compose.material3.DrawerValue
@@ -122,6 +123,7 @@ fun AidriyApp(
                 HorizontalDivider(Modifier.padding(vertical = Spacing.sm, horizontal = 28.dp))
                 DrawerItem(Icons.Outlined.Lightbulb, R.string.nav_ideas, "drawer_ideas") { go(Routes.IDEAS) }
                 DrawerItem(Icons.Outlined.Book, R.string.nav_journal, "drawer_journal") { go(Routes.JOURNAL) }
+                DrawerItem(Icons.Outlined.RecordVoiceOver, R.string.speech_title, "drawer_speech") { go(Routes.speech()) }
                 DrawerItem(Icons.Outlined.Dashboard, R.string.templates_title, "drawer_templates") { go(Routes.TEMPLATES) }
                 DrawerItem(Icons.Outlined.Search, R.string.search_title, "drawer_search") { go(Routes.SEARCH) }
                 HorizontalDivider(Modifier.padding(vertical = Spacing.sm, horizontal = 28.dp))

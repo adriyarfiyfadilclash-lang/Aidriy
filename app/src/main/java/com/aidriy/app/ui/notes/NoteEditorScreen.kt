@@ -50,6 +50,7 @@ import androidx.compose.material.icons.outlined.MoreHoriz
 import androidx.compose.material.icons.outlined.MoreVert
 import androidx.compose.material.icons.outlined.NotificationsNone
 import androidx.compose.material.icons.outlined.PushPin
+import androidx.compose.material.icons.outlined.RecordVoiceOver
 import androidx.compose.material.icons.outlined.Save
 import androidx.compose.material.icons.outlined.Sell
 import androidx.compose.material.icons.outlined.Share
@@ -109,6 +110,7 @@ import com.aidriy.app.core.time.DatePickerDates
 import com.aidriy.app.core.time.IndonesianDateFormatter
 import com.aidriy.app.domain.markdown.Markdown
 import com.aidriy.app.domain.model.StoredFile
+import com.aidriy.app.domain.speech.SpeechText
 import com.aidriy.app.ui.common.EditorEvent
 import com.aidriy.app.ui.common.EditorStatus
 import com.aidriy.app.ui.common.LoadErrorText
@@ -148,6 +150,7 @@ fun NoteEditorRoute(
     onClose: () -> Unit,
     onOpenFile: (String) -> Unit,
     onOpenAiSettings: () -> Unit = {},
+    onReadAloud: (String) -> Unit = {},
     onOpenNote: (String) -> Unit = {},
     onCreateNoteTitled: (String) -> Unit = {},
     viewModel: NoteEditorViewModel = viewModel(factory = NoteEditorViewModel.Factory),
@@ -312,6 +315,9 @@ fun NoteEditorRoute(
                         onReminder = askReminder,
                         onTags = { showTagSheet = true },
                         onFolder = { showFolderDialog = true },
+                        onReadAloud = {
+                            onReadAloud(SpeechText.fromMarkdown(listOf(draft.title, draft.content).filter { it.isNotBlank() }.joinToString("\n\n")))
+                        },
                         onShare = {
                             shareText(
                                 context,
@@ -881,6 +887,7 @@ private fun NoteMenu(
     onReminder: () -> Unit,
     onTags: () -> Unit,
     onFolder: () -> Unit,
+    onReadAloud: () -> Unit,
     onShare: () -> Unit,
     onArchive: () -> Unit,
     onDelete: () -> Unit,
@@ -898,6 +905,7 @@ private fun NoteMenu(
                 add(MenuEntry(R.string.reminder_set_action, Icons.Outlined.NotificationsNone, null, onReminder))
                 add(MenuEntry(R.string.tags_label, Icons.Outlined.Sell, null, onTags))
                 add(MenuEntry(R.string.note_move_folder, Icons.Outlined.Folder, "menu_folder", onFolder))
+                if (!editing) add(MenuEntry(R.string.speech_from_note, Icons.Outlined.RecordVoiceOver, "menu_speech", onReadAloud))
                 add(MenuEntry(R.string.action_share, Icons.Outlined.Share, null, onShare))
                 add(
                     MenuEntry(

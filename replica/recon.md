@@ -175,4 +175,4 @@ Yang sudah ada di NotesByAdriy dan bisa dipakai lagi: penyimpanan API key terenk
 
 ## Keputusan terbuka
 
-Tidak ada. Keduanya sudah diputuskan di `architecture.md`: fitur di dalam NotesByAdriy, dan Gemini TTS sebagai mesin kedua.
+Tidak ada. Keduanya sudah diputuskan di `architecture.md`: fitur di dalam NotesByAdriy, dan Supertonic 3 di HP sebagai mesin suara.

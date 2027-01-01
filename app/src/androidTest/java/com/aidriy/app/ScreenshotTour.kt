@@ -376,5 +376,33 @@ class ScreenshotTour {
         composeRule.onNodeWithTag("acc_to_register").performClick()
         Thread.sleep(300)
         shot("26_akun_daftar")
+        back()
+        Thread.sleep(400)
+        speechTour()
+    }
+
+    /** Suara: voice picker, one-time download, and a real recording made on the emulator. */
+    private fun speechTour() {
+        composeRule.onNodeWithTag("nav_beranda").performClick()
+        waitForTag("quick_speech")
+        shot("27_beranda_suara")
+        composeRule.onNodeWithTag("quick_speech").performClick()
+        waitForTag("speech_text")
+        shot("28_suara_kosong")
+        composeRule.onNodeWithTag("speech_text").performTextInput("Halo! Selamat datang di NotesByAdriy. Catatanmu sekarang bisa dibacakan.")
+        composeRule.onNodeWithTag("speech_voice").performClick()
+        waitForTag("speech_voice_sheet")
+        Thread.sleep(600)
+        shot("29_suara_pilih")
+        composeRule.onNodeWithTag("voice_CITRA").performClick()
+        Thread.sleep(600)
+        composeRule.onNodeWithTag("speech_generate").performClick()
+        waitForTag("speech_download_ok")
+        shot("30_suara_unduh")
+        composeRule.onNodeWithTag("speech_download_ok").performClick()
+        waitForTag("speech_job")
+        shot("31_suara_proses")
+        composeRule.waitUntilAtLeastOneExists(hasTestTag("speech_item"), timeoutMillis = 300_000)
+        shot("32_suara_hasil")
     }
 }
